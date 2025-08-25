@@ -1,0 +1,137 @@
+// @import './iconfont.css';
+
+.test {
+  // 可以通过 @apply 多个样式封装整体样式
+  @apply mt-4 ml-4;
+
+  padding-top: 4px;
+  color: red;
+}
+
+:root,
+page {
+  // 修改按主题色
+  --wot-color-theme: #212c74;
+
+  // 修改按钮背景色
+  --wot-button-error-bg-color: #e85e58;
+  --text-color-1: #000000;
+  --text-color-2: rgba(0, 0, 0, 0.85);
+  --text-color-3: rgba(0, 0, 0, 0.65);
+  --text-color-4: rgba(0, 0, 0, 0.4);
+  --swiper-pagination-bullet-inactive-color: #000000 !important;
+}
+
+
+.wot-theme-dark {
+  --wot-color-theme: #4e80ee;
+  --text-color-1: #ffffff;
+  --text-color-2: rgba(255, 255, 255, 0.85);
+  --text-color-3: rgba(255, 255, 255, 0.65);
+  --text-color-4: rgba(255, 255, 255, 0.4);
+  --swiper-pagination-bullet-inactive-color: #ffffff !important;
+}
+
+.wd-text.is-default {
+  color: var(--text-color-2) !important;
+}
+
+.text-primary {
+  color: var(--wot-color-theme);
+}
+
+.text-color-1 {
+  color: var(--text-color-1);
+}
+
+.text-color-2 {
+  color: var(--text-color-2);
+}
+
+.text-color-3 {
+  color: var(--text-color-3);
+}
+
+.text-color-4 {
+  color: var(--text-color-4);
+}
+
+body {
+	font-family: 'PingFang-SC-Regular';
+	background-color: #fff !important;
+}
+
+.animation-shake {
+  animation: shake 0.1s 3;
+}
+
+@keyframes shake {
+  0% {
+    transform: translateX(-4rpx);
+  }
+  100% {
+    transform: translateX(4rpx);
+  }
+}
+
+.animation-rotate {
+  animation: rotate infinite 1.8s linear;
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.card-title {
+  position: relative;
+  padding-left: 15px;
+
+  &::before {
+    position: absolute;
+    left: 0;
+    width: 6px;
+    height: 100%;
+    content: '';
+    background-color: #6b8fe1;
+  }
+}
+
+.ellipsis {
+    white-space: nowrap; /* 防止文本换行 */
+    overflow: hidden; /* 隐藏溢出的文本 */
+    text-overflow: ellipsis; /* 显示省略号 */
+}
+
+.register-container {
+  height: calc(100vh - 44px); // 100vh;
+  overflow: hidden;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+.register-title{
+	width: 100vw;
+	height: 60rpx;
+	padding: 0 30rpx;
+	margin-top: 41rpx;
+	font-family: PingFang-SC-Bold;
+	font-size: 60rpx;
+	color: #333333;
+}
+.register-tip{
+	color: #666666;
+	padding-left: 30rpx;
+	margin-top: 40rpx;
+	font-family: PingFang-SC-Medium;
+	font-size: 28rpx;
+}
+.register-form {
+  flex: 1;
+  padding: 80rpx 30rpx 0;
+  box-sizing: border-box;
+}

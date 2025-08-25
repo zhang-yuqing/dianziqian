@@ -1,0 +1,15 @@
+/* 苹方-简 常规体 */
+@font-face {
+    font-family: 'PingFang-SC-Regular';
+    src: url('./PingFangSC-Regular.ttf') format('truetype');
+}
+/* 苹方-简 中黑体 */
+@font-face {
+    font-family: 'PingFang-SC-Medium';
+    src: url('./PingFangSC-Medium.ttf') format('truetype');
+}
+/* 苹方-简 中粗体 */
+@font-face {
+    font-family: 'PingFang-SC-Bold';
+    src: url('./PingFangSC-Semibold.ttf') format('truetype');
+}
