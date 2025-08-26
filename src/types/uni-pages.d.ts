@@ -7,6 +7,8 @@ interface NavigateToOptions {
   url: "/pages/index/index" |
        "/pages/common/button" |
        "/pages/common/VerificationCode" |
+       "/pages/credit/index" |
+       "/pages/credit/progress" |
        "/pages/home/index" |
        "/pages/login/index" |
        "/pages/login/indexCopy" |
@@ -19,7 +21,7 @@ interface NavigateToOptions {
 interface RedirectToOptions extends NavigateToOptions {}
 
 interface SwitchTabOptions {
-  url: "/pages/home/index" | "/pages/notify/index" | "/pages/mine/index"
+  url: "/pages/home/index" | "/pages/notify/index" | "/pages/mine/index" | "/pages/notify/index" | "/pages/mine/index"
 }
 
 type ReLaunchOptions = NavigateToOptions | SwitchTabOptions;

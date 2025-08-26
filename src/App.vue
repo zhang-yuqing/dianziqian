@@ -95,4 +95,12 @@
 		-webkit-line-clamp: 3;
 		-webkit-box-orient: vertical;
 	}
+	.uni-tabbar-border{
+		background-color: #fff !important;
+		
+	}
+	// .uni-tabbar .uni-tabbar__icon:nth-child(1){
+	// 	width: 80rpx !important;
+	// 	height: 80rpx !important;
+	// }
 </style>

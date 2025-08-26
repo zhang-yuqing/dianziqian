@@ -83,8 +83,9 @@
     {
       "path": "pages/credit/progress",
       "type": "page",
+      "layout": "default",
       "style": {
-        "navigationBarTitleText": "我的历史信用分"
+        "navigationBarTitleText": ""
       }
     },
     {
@@ -110,14 +111,6 @@
       "style": {
         "navigationStyle": "custom",
         "navigationBarTitleText": "登录"
-      }
-    },
-    {
-      "path": "pages/login/verifyCode",
-      "type": "page",
-      "layout": "default",
-      "style": {
-        "navigationBarTitleText": ""
       }
     },
     {
