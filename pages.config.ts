@@ -27,20 +27,31 @@ export default defineUniPages({
 		spacing: '3px',
 		list: [
 			{
-				iconPath: '/static/tabbar/workbench.png',
-				selectedIconPath: '/static/tabbar/workbenchHL.png',
+				iconPath: '/static/tabbar/home.png',
+				selectedIconPath: '/static/tabbar/home.png',
 				pagePath: 'pages/home/index',
 				text: '首页',
 			},
 			{
-				iconPath: '/static/tabbar/workbench.png',
-				selectedIconPath: '/static/tabbar/workbenchHL.png',
+				iconPath: '/static/tabbar/contract.png',
+				selectedIconPath: '/static/tabbar/contract.png',
 				pagePath: 'pages/notify/index',
-				text: '消息',
+				text: '合同',
+			},
+			{
+				iconPath: '/static/tabbar/Initiate.png',
+				selectedIconPath: '/static/tabbar/Initiate.png',
+				pagePath: 'pages/mine/index',
+			},
+			{
+				iconPath: '/static/tabbar/credit.png',
+				selectedIconPath: '/static/tabbar/credit.png',
+				pagePath: 'pages/notify/index',
+				text: '信用',
 			},
 			{
 				iconPath: '/static/tabbar/mine.png',
-				selectedIconPath: '/static/tabbar/mineHL.png',
+				selectedIconPath: '/static/tabbar/mine.png',
 				pagePath: 'pages/mine/index',
 				text: '我的',
 			},
