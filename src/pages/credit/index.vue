@@ -3,6 +3,12 @@
   <view class="credit-score-page">
     <!-- 头部信用分展示区域 -->
     <view class="credit-header">
+		<view class="header-title">
+			提升信用
+		</view>
+		<view @click="jumpIndex('../home/index')">
+			<img class="back-icon"src="../../static/images/backBtn.png" alt="" />
+		</view>
       <view class="radar-chart">
 		<view class="">
 		  	<view class="chart-num">
@@ -19,7 +25,7 @@
 		<!-- </view>  -->
       	<!-- <wd-img :src="chartImg" class="chart-img" mode=""></wd-img> -->
       </view>
-	  <view class="history" @click="viewHistory">
+	  <view class="history" @click="clickJump('/pages/credit/progress')">
 	  	信用分历史
 	  </view>
     </view>
@@ -140,16 +146,35 @@ const handleTaskClick = (task) => {
 
 
 //查看历史
-const viewHistory = () => {
+const clickJump = (url) => {
+	console.log(url)
 	uni.navigateTo({
-		url:"/pages/credit/progress"
+		url:url,//"/pages/credit/progress"
 	})
 }
+const jumpIndex = (url) => {
+	console.log(url)
+	uni.switchTab({   
+		url:'../home/index'
+	})
+
+}
+ 
 onLoad(() => {
 })
 </script>
 
 <style scoped>
+.header-title{
+	text-align: center;
+	font-family: PingFang-SC-Bold;
+	font-size: 32rpx;
+	color: #FFFFFF;
+}
+.back-icon{
+	width: 16rpx;
+	height: 30rpx;
+}
 .history{
 	position: absolute;
 	right: 0;
@@ -228,6 +253,7 @@ onLoad(() => {
   min-height:45vh;
   background-color: #00062F;
   padding: 30rpx;
+  padding-top: 0;
   color: #FFFFFF;
 }
 .credit-growth-container {
