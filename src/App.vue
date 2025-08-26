@@ -99,8 +99,22 @@
 		background-color: #fff !important;
 		
 	}
-	// .uni-tabbar .uni-tabbar__icon:nth-child(1){
-	// 	width: 80rpx !important;
-	// 	height: 80rpx !important;
-	// }
+	.uni-tabbar {
+		background-color: #fff !important;
+	/*.uni-tabbar__item:nth-last-child(3) 修改倒数第三个 也就是中间的图标 我这边底部栏是五个*/
+		.uni-tabbar__item:nth-last-child(3) {
+			.uni-tabbar__bd {
+			/*.uni-tabbar__icon 去掉原图标大小，强制为自适应宽高*/
+				.uni-tabbar__icon {
+					width: auto !important;
+					height: auto !important;
+				}
+				/*图标大小 !important 强制覆盖*/
+				img {
+					height: 72rpx !important;
+					width: 72rpx !important;
+				}
+			}
+		}
+	}
 </style>

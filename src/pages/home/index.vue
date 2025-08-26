@@ -259,6 +259,7 @@ const jumpCredit = () => {
   border-radius: 20rpx;
   padding: 30rpx 10rpx;
   box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+  padding-bottom: 0;
 }
 
 .grid-row {

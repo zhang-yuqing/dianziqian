@@ -18,9 +18,9 @@
     "selectedColor": "#688bdc",
     "backgroundColor": "#F8F8F8",
     "borderStyle": "black",
-    "height": "50px",
-    "fontSize": "10px",
-    "iconWidth": "24px",
+    "height": "60px",
+    "fontSize": "20rpx",
+    "iconWidth": "44rpx",
     "spacing": "3px",
     "list": [
       {
