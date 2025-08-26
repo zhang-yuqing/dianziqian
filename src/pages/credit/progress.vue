@@ -29,6 +29,9 @@
 			  <view class="content-body">
 			    <text class="status">{{ item.status }}</text>
 			  </view>
+			  <view class="time-list">
+			  	{{ item.time }}
+			  </view>
 			</view>
 		</view>
         
@@ -46,10 +49,12 @@ const timelineData = ref([
 		  {
 			score: 785,
 			status: '评估完成 上涨10分',
+			time:'08/04'
 		  },
 		  {
 			score: 785,
 			status: '评估完成 上涨10分',
+			time:'08/04'
 		  },
 	  ]
 	},
@@ -59,18 +64,22 @@ const timelineData = ref([
 		{
 			score: 785,
 			status: '评估完成 上涨10分',
+			time:'07/04'
 		},
 		{
 			score: 785,
 			status: '评估完成 上涨10分',
+			time:'07/04'
 		},
 		{
 			score: 785,
 			status: '评估完成 上涨10分',
+			time:'07/04'
 		},
 		{
 			score: 785,
 			status: '评估完成 上涨10分',
+			time:'07/04'
 		},
 	  ]
 	},
@@ -80,6 +89,7 @@ const timelineData = ref([
 			{
 				score: 785,
 				status: '评估完成 上涨10分',
+			time:'06/04'
 			},
 	  ]
 	},
@@ -144,6 +154,8 @@ const clickJump = (url) => {
   flex-direction: column;
   /* gap: 30rpx; */
   margin: 0 auto;
+  width: 100%;
+  margin-left: 24%;
 }
 
 .timeline {
@@ -191,6 +203,7 @@ const clickJump = (url) => {
   box-shadow: 0 4rpx 10rpx rgba(0, 0, 0, 0.05); */
   position: relative;
   margin-bottom: 50rpx;
+  width: 85%;
 }
 
 /* 内容区域左侧小三角 */
@@ -212,7 +225,14 @@ const clickJump = (url) => {
   align-items: center;
   margin-top: -5px;
 }
-
+.time-list{
+	position: absolute;
+	right: 0;
+	top: -5px;
+	color:#999999;
+	font-family: PingFang-SC-Regular;
+	font-size: 26rpx;
+}
 .date {
   font-size: 30rpx;
   font-weight: 500;
@@ -220,14 +240,15 @@ const clickJump = (url) => {
 }
 
 .score {
-  font-size: 30rpx;
-  font-weight: bold;
-  /* color: #36d399; */
+  font-family: PingFang-SC-Bold;
+  font-size: 26rpx;
+  color: #333333;
 }
 
 .status {
-  font-size: 26rpx;
-  color: #666;
+  font-family: PingFang-SC-Regular;
+  font-size: 24rpx;
+  color: #999999;
   line-height: 1.5;
 }
 </style>
