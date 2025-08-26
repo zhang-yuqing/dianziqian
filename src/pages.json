@@ -1,7 +1,7 @@
 {
   "globalStyle": {
     "navigationStyle": "default",
-    "navigationBarTitleText": "unibest",
+    "navigationBarTitleText": "标题",
     "navigationBarBackgroundColor": "#ffffff",
     "navigationBarTextStyle": "black",
     "backgroundColor": "#f5f5f5"
@@ -18,7 +18,7 @@
     "selectedColor": "#688bdc",
     "backgroundColor": "#F8F8F8",
     "borderStyle": "black",
-    "height": "60px",
+    "height": "50px",
     "fontSize": "20rpx",
     "iconWidth": "44rpx",
     "spacing": "3px",
