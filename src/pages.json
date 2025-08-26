@@ -1,7 +1,7 @@
 {
   "globalStyle": {
     "navigationStyle": "default",
-    "navigationBarTitleText": "标题",
+    "navigationBarTitleText": "unibest",
     "navigationBarBackgroundColor": "#ffffff",
     "navigationBarTextStyle": "black",
     "backgroundColor": "#f5f5f5"
@@ -19,7 +19,7 @@
     "backgroundColor": "#F8F8F8",
     "borderStyle": "black",
     "height": "50px",
-    "fontSize": "20rpx",
+    "fontSize": "10px",
     "iconWidth": "44rpx",
     "spacing": "3px",
     "list": [
@@ -85,7 +85,7 @@
       "type": "page",
       "layout": "default",
       "style": {
-        "navigationBarTitleText": ""
+        "navigationBarTitleText": "我的历史信用分"
       }
     },
     {

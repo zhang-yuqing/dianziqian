@@ -3,7 +3,7 @@ import { defineUniPages } from '@uni-helper/vite-plugin-uni-pages'
 export default defineUniPages({
 	globalStyle: {
 		navigationStyle: 'default',
-		navigationBarTitleText: 'unibest',
+		navigationBarTitleText: '标题',
 		navigationBarBackgroundColor: '#ffffff',
 		navigationBarTextStyle: 'black',
 		backgroundColor: '#f5f5f5',

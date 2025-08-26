@@ -73,7 +73,7 @@ import { useRouter } from 'vue-router'; // UniApp 路由 hooks
 // 模拟信用分数据
 const creditScore = ref(785);
 const chartImg = ref('../../static/images/radarChart.png')
-const  chartData = ref({});
+const chartData = ref({});
 const chartTip = ref([
 	{name:'维度',num:200,style:'tip tip1'},
 	{name:'维度',num:200,style:'tip tip2'},
@@ -147,17 +147,14 @@ const handleTaskClick = (task) => {
 
 //查看历史
 const clickJump = (url) => {
-	console.log(url)
 	uni.navigateTo({
 		url:url,//"/pages/credit/progress"
 	})
 }
 const jumpIndex = (url) => {
-	console.log(url)
 	uni.switchTab({   
 		url:'../home/index'
 	})
-
 }
  
 onLoad(() => {
