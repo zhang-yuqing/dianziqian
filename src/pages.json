@@ -19,7 +19,7 @@
     "backgroundColor": "#F8F8F8",
     "borderStyle": "black",
     "height": "50px",
-    "fontSize": "10px",
+    "fontSize": "20rpx",
     "iconWidth": "44rpx",
     "spacing": "3px",
     "list": [
@@ -85,9 +85,19 @@
       "type": "page",
       "layout": "default",
       "style": {
-        "navigationBarTitleText": "我的历史信用分"
+		    "navigationStyle": "custom",
+        "navigationBarTitleText": ""
       }
     },
+	{
+	  "path": "pages/creditCode/index",
+	  "type": "page",
+	  "layout": "default",
+	  "style": {
+		    "navigationStyle": "custom",
+	    "navigationBarTitleText": ""
+	  }
+	},
     {
       "path": "pages/home/index",
       "type": "page",

@@ -21,7 +21,7 @@
           <text class="status-text">信用极好</text>
           <text class="evaluate-time">评估时间: {{ evaluateTime }}</text>
         </view>
-		<view class="improve-btn" @click="jumpCredit">提升信用</view>
+		<view class="improve-btn" @click="clickJump('/pages/credit/index')">提升信用</view>
       </view>
       
       
@@ -41,7 +41,8 @@
     <view class="function-grid">
       <!-- 第一行功能 -->
       <view class="grid-row mb-0">
-        <view class="grid-item" v-for="(item, index) in topFunctions" :key="index">
+        <view class="grid-item" v-for="(item, index) in topFunctions" 
+		:key="index" @click="clickJump(item.url)">
           <view class="icon-wrapper">
             <!-- <uni-icons :type="item.icon" size="24" color="#ffffff" />  :style="{ backgroundColor: item.bgColor }"-->
 			<wd-img :src="item.iconsrc" mode="图片" class="w-100 h-100"></wd-img> 
@@ -106,10 +107,10 @@ const markers = ref([150, 300, 450, 600, 750, 900]);
 
 // 功能菜单数据
 const topFunctions = ref([
-  { name: '信用码', icon: 'creditcard', bgColor: '#52c41a',iconsrc:'../../static/images/code.png' },
-  { name: '发需求', icon: 'compose', bgColor: '#1890ff',iconsrc:'../../static/images/demand.png' },
-  { name: '建合同', icon: 'file-text', bgColor: '#fa8c16',iconsrc:'../../static/images/contract.png' },
-  { name: '扫一扫', icon: 'scan', bgColor: '#722ed1',iconsrc:'../../static/images/scanCode.png' }
+  { name: '信用码', icon: 'creditcard', bgColor: '#52c41a',iconsrc:'../../static/images/code.png',url:'/pages/creditCode/index' },
+  { name: '发需求', icon: 'compose', bgColor: '#1890ff',iconsrc:'../../static/images/demand.png',url:'/pages/creditCode/index' },
+  { name: '建合同', icon: 'file-text', bgColor: '#fa8c16',iconsrc:'../../static/images/contract.png',url:'/pages/creditCode/index' },
+  { name: '扫一扫', icon: 'scan', bgColor: '#722ed1',iconsrc:'../../static/images/scanCode.png',url:'/pages/creditCode/index' }
 ]);
 
 const middleFunctions = ref([
@@ -136,9 +137,9 @@ const marketNews = ref([
 ]);
 
 //提升信用
-const jumpCredit = () => {
+const clickJump = (url) => {
 	uni.navigateTo({
-		url:'/pages/credit/index'
+		url:url
 	})
 }
 </script>
