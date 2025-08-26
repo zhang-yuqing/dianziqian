@@ -94,8 +94,7 @@
 	  "type": "page",
 	  "layout": "default",
 	  "style": {
-		    "navigationStyle": "custom",
-	    "navigationBarTitleText": ""
+		 "navigationStyle": "custom"
 	  }
 	},
     {
