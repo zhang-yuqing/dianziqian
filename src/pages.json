@@ -24,20 +24,31 @@
     "spacing": "3px",
     "list": [
       {
-        "iconPath": "/static/tabbar/workbench.png",
-        "selectedIconPath": "/static/tabbar/workbenchHL.png",
+        "iconPath": "/static/tabbar/home.png",
+        "selectedIconPath": "/static/tabbar/home.png",
         "pagePath": "pages/home/index",
         "text": "首页"
       },
       {
-        "iconPath": "/static/tabbar/workbench.png",
-        "selectedIconPath": "/static/tabbar/workbenchHL.png",
+        "iconPath": "/static/tabbar/contract.png",
+        "selectedIconPath": "/static/tabbar/contract.png",
         "pagePath": "pages/notify/index",
-        "text": "消息"
+        "text": "合同"
+      },
+      {
+        "iconPath": "/static/tabbar/Initiate.png",
+        "selectedIconPath": "/static/tabbar/Initiate.png",
+        "pagePath": "pages/mine/index"
+      },
+      {
+        "iconPath": "/static/tabbar/credit.png",
+        "selectedIconPath": "/static/tabbar/credit.png",
+        "pagePath": "pages/notify/index",
+        "text": "信用"
       },
       {
         "iconPath": "/static/tabbar/mine.png",
-        "selectedIconPath": "/static/tabbar/mineHL.png",
+        "selectedIconPath": "/static/tabbar/mine.png",
         "pagePath": "pages/mine/index",
         "text": "我的"
       }
@@ -61,8 +72,29 @@
       "type": "page"
     },
     {
+      "path": "pages/credit/index",
+      "type": "page",
+      "layout": "default",
+      "style": {
+        "navigationBarTitleText": "",
+		"navigationBarBackgroundColor": "#00062F"
+      }
+    },
+    {
+      "path": "pages/credit/progress",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "我的历史信用分"
+      }
+    },
+    {
       "path": "pages/home/index",
-      "type": "page"
+      "type": "page",
+      "layout": "default",
+      "style": {
+        "navigationBarTitleText": "",
+		"navigationBarBackgroundColor": "#3355FF"
+      }
     },
     {
       "path": "pages/login/index",
@@ -78,6 +110,14 @@
       "style": {
         "navigationStyle": "custom",
         "navigationBarTitleText": "登录"
+      }
+    },
+    {
+      "path": "pages/login/verifyCode",
+      "type": "page",
+      "layout": "default",
+      "style": {
+        "navigationBarTitleText": ""
       }
     },
     {
