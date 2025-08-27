@@ -85,8 +85,8 @@
       "type": "page",
       "layout": "default",
       "style": {
-		    "navigationStyle": "custom",
-        "navigationBarTitleText": ""
+		"navigationStyle": "custom"
+        // "navigationBarTitleText": "我的历史信用分"
       }
     },
 	{
@@ -95,6 +95,15 @@
 	  "layout": "default",
 	  "style": {
 		 "navigationStyle": "custom"
+	  }
+	},
+	{
+	  "path": "pages/contract/index",
+	  "type": "page",
+	  "layout": "default",
+	  "style": {
+		    "navigationStyle": "custom",
+	    "navigationBarTitleText": ""
 	  }
 	},
     {

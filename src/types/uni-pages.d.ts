@@ -7,6 +7,7 @@ interface NavigateToOptions {
   url: "/pages/index/index" |
        "/pages/common/button" |
        "/pages/common/VerificationCode" |
+       "/pages/contract/index" |
        "/pages/credit/index" |
        "/pages/credit/progress" |
        "/pages/creditCode/code" |

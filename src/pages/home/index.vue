@@ -109,7 +109,7 @@ const markers = ref([150, 300, 450, 600, 750, 900]);
 const topFunctions = ref([
   { name: '信用码', icon: 'creditcard', bgColor: '#52c41a',iconsrc:'../../static/images/code.png',url:'/pages/creditCode/index' },
   { name: '发需求', icon: 'compose', bgColor: '#1890ff',iconsrc:'../../static/images/demand.png',url:'/pages/creditCode/index' },
-  { name: '建合同', icon: 'file-text', bgColor: '#fa8c16',iconsrc:'../../static/images/contract.png',url:'/pages/creditCode/index' },
+  { name: '建合同', icon: 'file-text', bgColor: '#fa8c16',iconsrc:'../../static/images/contract.png',url:'/pages/contract/index' },
   { name: '扫一扫', icon: 'scan', bgColor: '#722ed1',iconsrc:'../../static/images/scanCode.png',url:'/pages/creditCode/index' }
 ]);
 

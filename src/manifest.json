@@ -17,8 +17,7 @@
     },
     "modules": {
       "Barcode": {},
-      "Camera": {},
-      "Canvas": "nvue canvas"
+      "Camera": {}
     },
     "distribute": {
       "android": {

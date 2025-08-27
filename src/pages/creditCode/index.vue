@@ -1,15 +1,7 @@
-<route lang="json5" type="page">
-{
-	layout: 'default',
-	style: {
-		navigationBarTitleText: '生成信用码',
-	},
-}
-</route>
 <template>
 	<view class="container">
 	  <view class="top">
-	  	<view class="back-icon"></view>
+	  	<view class="back-icon" @click="jumpIndex"></view>
 		<view class="page-name">
 			生成信用码
 		</view>
@@ -73,37 +65,41 @@ const navList = ref([
 	{name:"访问权限",type:"permission",icon:"../../static/images/righticon.png"},
 ])
 // 保存二维码
-const saveQrCode = async () => {
- try {
-     showLoading('正在保存...');
-     
-     // 保存图片到相册
-     const result = await saveImageToPhotosAlbum(qrImgUrl.value);
-     
-     if (result.success) {
-       showToast('保存成功');
-     }
-   } catch (error) {
-     console.error('保存失败:', error);
-     // 如果是因为权限问题
-     if (error.errMsg.includes('deny')) {
-       showToast('请开启相册权限');
-       // 引导用户打开设置页面
-       setTimeout(() => {
-         uni.openSetting({
-           success: (res) => {
-             console.log('设置页面返回:', res);
-           }
-         });
-       }, 1000);
-     } else {
-       showToast('保存失败，请重试');
-     }
-   } finally {
-     hideLoading();
-   }
-};
+const savecode = () => {
+	setTimeout(()=>{	//在draw方法调用之后，为了避免出现异常，所以采用定时器
+		uni.canvasToTempFilePath({	// 这里保存图片使用uniapp官方的方法，先获取文件临时路径
+			canvasId: 'qrcode',
+			fileType: 'png',
+			width: '530',
+			height: '530',
+			success: res => {
+				console.log(res) //返回字段tempFilePath就是文件的临时文件路径
+				// 获取文件的临时路径之后结合saveImageToPhotosAlbu方法就可以把二维码保存到相册中
+				uni.saveImageToPhotosAlbum({
+					filePath: res.tempFilePath,
+					success:res=>{
+						uni.showToast({
+							title:'保存成功',
+							icon:'success'
+						})
+					},
+					fail: err => {
+						console.log(err);
+					}
+				})
+			},
+			fail: err => {
+				console.log(err);
+			}
+		})
+	},1000)
+}
 
+const jumpIndex = (url) => {
+	uni.switchTab({   
+		url:'../home/index'
+	})
+}
 onMounted(() => {
 	// generateQrCode()
 })
