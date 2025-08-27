@@ -19,7 +19,9 @@
 		<view class="setting-con" v-for="(item,index) in navList" :key="index">
 			<view class="setting-item" @click="navigateTo(item.type)">
 				<text class="setting-text">{{ item.name }}</text>
-				<img :src="item.icon" class="right-icon" alt="" srcset="" />
+				<view class="right-icon">
+					<!-- <img :src="item.icon" style="width:12rpx;height:24rpx" alt="" srcset="" /> -->
+				</view>
 				<!-- <uni-icons type="right" size="18" color="#999999"></uni-icons> -->
 			</view>
 			<view class="divider"></view>
@@ -32,7 +34,7 @@
 				:show-menu-by-longpress="true"
 			  ></image> -->
 			
-			  <uqrcode ref="uqrcode" size="310" class="code-img" canvas-id="qrcode" value="https://uqrcode.cn/doc" ></uqrcode>
+			  <uqrcode ref="uqrcode" size="250" class="code-img" canvas-id="qrcode" value="https://uqrcode.cn/doc" ></uqrcode>
 		</view>
 		<view class="code-text">
 			扫一扫上面的二维码图案，查看信用
@@ -64,14 +66,6 @@ const loadingText = ref('');
 const qrContent = ref('二维码内容');
 // 二维码图片地址
 const qrImgUrl = ref('');
-
-const options = ref({
-  text: '这是一个二维码',
-  width: 530,
-  height: 530,
-  colorDark: '#000000',
-  colorLight: '#ffffff',
-})
 
 const navList = ref([
 	{name:"展示信息",type:"info",icon:"../../static/images/righticon.png"},
@@ -117,10 +111,10 @@ onMounted(() => {
 
 <style scoped>
 .container {
-	padding-top: 30rpx;
+	padding-top: 80rpx;
 	display: flex;
 	flex-direction: column;
-	height: calc(100vh - 30rpx);
+	height: calc(100vh - 80rpx);
 	/* min-height: 100vh; */
 	background-color: #3355FF;
 	overflow: hidden;
@@ -135,6 +129,7 @@ onMounted(() => {
 }
 .back-icon{
 	margin-left: 30rpx;
+	position: absolute;
 	width: 16rpx;
 	height: 30rpx;
 	background-size: 100%;
@@ -153,7 +148,7 @@ onMounted(() => {
 	width: 82%;
 	height: 77vh;
 	margin: auto;
-	margin-top: 10vh;
+	margin-top: 150rpx;
 	background: #FFFFFF;
 	box-shadow: 0rpx 6rpx 30rpx 0rpx rgba(0,0,0,0.1);
 	border-radius: 16rpx;
@@ -166,17 +161,22 @@ onMounted(() => {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 50px;
-  /* padding: 0 16px; */
+  padding:32rpx  0;
   background-color: #ffffff;
+  position: relative;
 }
 .right-icon{
 	width: 12rpx;
 	height: 24rpx;
-	float:right;
+	/* float:right; */
+	/* position: absolute;
+	right: 0 */;
+	background-image: url('../../static/images/righticon.png');
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
 }
 .setting-text {
-	font-size: 16px;
+	font-size: 28rpx;
 	color: #333333;
 }
 
@@ -205,7 +205,6 @@ onMounted(() => {
 .code-img{
 	width: 530rpx !important;
 	height: 530rpx !important;
-	background-color: plum;
 }
 .operation-btns {
 	width: 530rpx;
@@ -215,9 +214,12 @@ onMounted(() => {
 }
 
 .op-btn {
-	margin-top: 50rpx;
+	margin-top: 30rpx;
 	padding: 0 16px;
 	text-align: center;
+	font-size: 26rpx;
+	color: #333333;
+	font-family: PingFang-SC-Regular;
 	background-color: transparent;
 	border-right: 1px solid rgba(0,0,0, 0.1) ;
 }
