@@ -88,8 +88,8 @@ const accountInfo = ref('******');
  
 // 导航返回
 const navigateBack = () => {
-	router.push({
-	  path: '/pages/register/index',
+	uni.navigateTo({
+		url: '/pages/register/index',
 	});
 };
  
@@ -195,11 +195,10 @@ const onBack = () => {
 
 // 确认按钮点击
 const onConfirm = () => {
-	  
     // 验证成功后跳转到相应页面
-    // uni.navigateTo({
-    // 	url:'/pages/register/setPassword'
-    // })
+    uni.navigateTo({
+    	url:'/pages/login/index'
+    })
 };
 
 </script>

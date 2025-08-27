@@ -52,6 +52,7 @@ export default defineManifestConfig({
     modules: {
       Barcode: {},
       Camera: {},
+	  "Canvas" : "nvue canvas"    //使用Canvas模块
     },
     /* 应用发布信息 */
     distribute: {

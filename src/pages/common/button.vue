@@ -29,7 +29,7 @@
 		isdisabled.value = obj.value;
 	}
 	
-	expose({ goToNextStep, setInfo });
+	defineExpose({ goToNextStep, setInfo });
 	
 </script>
 

@@ -9,6 +9,7 @@ interface NavigateToOptions {
        "/pages/common/VerificationCode" |
        "/pages/credit/index" |
        "/pages/credit/progress" |
+       "/pages/creditCode/code" |
        "/pages/creditCode/index" |
        "/pages/home/index" |
        "/pages/login/index" |

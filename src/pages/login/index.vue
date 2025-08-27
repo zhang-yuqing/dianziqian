@@ -179,6 +179,9 @@ const handleLanguage = () => {
 const goToNextStep = () => {
 	let type = activeTab.value === 0 ? 'phone' : 'email';
 	let value = activeTab.value === 0 ? phoneNumber.value : email.value;
+	uni.switchTab({
+		url:'/pages/home/index'
+	})
   //   uni.navigateTo({
 		// url: `/pages/register/verifyCode?type=${type}&account=${value}`,
   //   });
@@ -186,12 +189,16 @@ const goToNextStep = () => {
 
 // 前往密码登录
 const goToPasswordLogin = () => {
-  router.push('/pages/login/login');
+    uni.navigateTo({
+  		url: '/pages/login/index',
+    });
 };
 
 // 前往企业注册
 const goToEnterpriseRegister = () => {
-  router.push('/pages/enterprise-register/enterprise-register');
+  uni.navigateTo({
+  	url: '/pages/login/index',
+  });
 };
 
 // 显示注册协议

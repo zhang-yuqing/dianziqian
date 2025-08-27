@@ -164,12 +164,16 @@ const goToNextStep = () => {
 
 // 前往密码登录
 const goToPasswordLogin = () => {
-  router.push('/pages/login/login');
+  uni.navigateTo({
+  	url:'/pages/login/index'
+  })
 };
 
 // 前往企业注册
 const goToEnterpriseRegister = () => {
-  router.push('/pages/enterprise-register/enterprise-register');
+	uni.navigateTo({
+		url:'/pages/login/index'
+	})
 };
 
 // 显示注册协议
