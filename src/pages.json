@@ -102,6 +102,14 @@
 	    "navigationBarTitleText": ""
 	  }
 	},
+	{
+	  "path": "pages/contract/transaction",
+	  "type": "page",
+	  "style": {
+		"navigationStyle": "custom",
+	    "navigationBarTitleText": ""
+	  }
+	},
     {
       "path": "pages/home/index",
       "type": "page",

@@ -19,10 +19,6 @@
 		  </block>
 		</wd-tabs>
 	</view>
-	
-	
-	
-	
 </view>
 </template>
 

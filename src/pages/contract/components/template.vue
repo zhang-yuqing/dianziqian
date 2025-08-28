@@ -28,7 +28,7 @@
 	  	<view class="section-title">{{ item.name }}</view>
 	  	<!-- 合同模板网格 -->
 	  	<view class="card-list">
-	  		<view class="card-item" v-for="(obj,i) in item.data" :key="i">
+	  		<view class="card-item" v-for="(obj,i) in item.data" :key="i" @click="jumpType(item.name,obj.type)">
 	  			<view class="card-item-name">
 					{{ obj.name }}
 	  			</view>
@@ -136,15 +136,12 @@ const templates = ref([
   },
 ]);
 
-// 根据选中的标签过滤模板
-const filteredTemplates = computed(() => {
-  if (activeTab.value === 'recommend') {
-    // 推荐标签下显示前4个常用模板
-    return templates.value.slice(0, 4);
-  }
-  return templates.value.filter(template => template.category === activeTab.value);
-});
-
+// 根据选中的标签跳转页面
+const jumpType = (name,type) => {
+	uni.navigateTo({
+	  url: '/pages/contract/transaction'
+	});
+}
 // 显示搜索
 const showSearch = () => {
   uni.showToast({
