@@ -99,7 +99,7 @@
 		position:fixed;
 		width: 100%;
 		background-color: #fff;
-		padding: 20rpx;
+		padding-bottom: 20rpx;
 	}
 	.back-icon{
 		margin-left: 30rpx;
