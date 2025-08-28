@@ -9,6 +9,10 @@ interface NavigateToOptions {
        "/pages/common/VerificationCode" |
        "/pages/contract/index" |
        "/pages/contract/transaction" |
+       "/pages/contractType/detail" |
+       "/pages/contractType/index" |
+       "/pages/contractType/signature" |
+       "/pages/contractType/signatureFile" |
        "/pages/credit/index" |
        "/pages/credit/progress" |
        "/pages/creditCode/code" |
@@ -26,7 +30,7 @@ interface NavigateToOptions {
 interface RedirectToOptions extends NavigateToOptions {}
 
 interface SwitchTabOptions {
-  url: "/pages/home/index" | "/pages/notify/index" | "/pages/mine/index" | "/pages/notify/index" | "/pages/mine/index"
+  url: "/pages/home/index" | "/pages/contractType/index" | "/pages/mine/index" | "/pages/notify/index" | "/pages/mine/index"
 }
 
 type ReLaunchOptions = NavigateToOptions | SwitchTabOptions;

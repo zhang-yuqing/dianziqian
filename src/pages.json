@@ -32,7 +32,7 @@
       {
         "iconPath": "/static/tabbar/contract.png",
         "selectedIconPath": "/static/tabbar/contractActive.png",
-        "pagePath": "pages/notify/index",
+        "pagePath": "pages/contractType/index",
         "text": "合同"
       },
       {
@@ -110,6 +110,23 @@
 	    "navigationBarTitleText": ""
 	  }
 	},
+	{      "path": "pages/contractType/detail",      "type": "page",
+	  "style": {
+		"navigationStyle": "custom",
+	    "navigationBarTitleText": ""
+	  }    },    {      "path": "pages/contractType/index",      "type": "page",
+	  "style": {
+		"navigationStyle": "custom",
+	    "navigationBarTitleText": ""
+	  }    },    {      "path": "pages/contractType/signature",      "type": "page",
+	  "style": {
+		"navigationStyle": "custom",
+	    "navigationBarTitleText": ""
+	  }    },    {      "path": "pages/contractType/signatureFile",      "type": "page",
+	  "style": {
+		"navigationStyle": "custom",
+	    "navigationBarTitleText": ""
+	  }    },
     {
       "path": "pages/initiate/index",
       "type": "page",

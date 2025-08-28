@@ -35,7 +35,7 @@ export default defineUniPages({
 			{
 				iconPath: '/static/tabbar/contract.png',
 				selectedIconPath: '/static/tabbar/contractActive.png',
-				pagePath: 'pages/notify/index',
+				pagePath: 'pages/contractType/index',
 				text: '合同',
 			},
 			{
