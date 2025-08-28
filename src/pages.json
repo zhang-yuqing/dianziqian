@@ -1,5 +1,11 @@
 {
-  "globalStyle": {},
+  "globalStyle": {
+    "navigationStyle": "default",
+    "navigationBarTitleText": "unibest",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f5f5f5"
+  },
   "easycom": {
     "autoscan": true,
     "custom": {
@@ -13,8 +19,8 @@
     "backgroundColor": "#F8F8F8",
     "borderStyle": "black",
     "height": "50px",
-    "fontSize": "10px",
-    "iconWidth": "24px",
+    "fontSize": "20rpx",
+    "iconWidth": "44rpx",
     "spacing": "3px",
     "list": [
       {
@@ -66,45 +72,47 @@
       "type": "page"
     },
     {
-      "path": "pages/contract/index",
-      "type": "page"
-    },
-    {
-      "path": "pages/contract/transaction",
-      "type": "page"
-    },
-    {
       "path": "pages/credit/index",
-      "type": "page"
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "",
+		"navigationBarBackgroundColor": "#00062F"
+      }
     },
     {
       "path": "pages/credit/progress",
       "type": "page",
-      "layout": "default",
       "style": {
-        "navigationBarTitleText": "我的历史信用分"
+		"navigationStyle": "custom"
+        // "navigationBarTitleText": "我的历史信用分"
       }
     },
-    {
-      "path": "pages/creditCode/code",
-      "type": "page"
-    },
-    {
-      "path": "pages/creditCode/index",
-      "type": "page"
-    },
+	{
+	  "path": "pages/creditCode/index",
+	  "type": "page",
+	  "style": {
+		 "navigationStyle": "custom"
+	  }
+	},
+	{
+	  "path": "pages/contract/index",
+	  "type": "page",
+	  "style": {
+		"navigationStyle": "custom",
+	    "navigationBarTitleText": ""
+	  }
+	},
     {
       "path": "pages/home/index",
       "type": "page",
-      "layout": "default",
       "style": {
-        "navigationBarTitleText": ""
+        "navigationBarTitleText": "",
+		"navigationBarBackgroundColor": "#3355FF"
       }
     },
     {
       "path": "pages/login/index",
       "type": "page",
-      "layout": "default",
       "style": {
         "navigationBarTitleText": ""
       }
@@ -134,7 +142,6 @@
     {
       "path": "pages/register/index",
       "type": "page",
-      "layout": "default",
       "style": {
         "navigationBarTitleText": ""
       }
@@ -142,7 +149,6 @@
     {
       "path": "pages/register/setPassword",
       "type": "page",
-      "layout": "default",
       "style": {
         "navigationBarTitleText": ""
       }
@@ -150,7 +156,6 @@
     {
       "path": "pages/register/verifyCode",
       "type": "page",
-      "layout": "default",
       "style": {
         "navigationBarTitleText": ""
       }
