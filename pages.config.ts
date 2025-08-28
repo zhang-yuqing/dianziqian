@@ -51,7 +51,7 @@ export default defineUniPages({
 			},
 			{
 				iconPath: '/static/tabbar/mine.png',
-				selectedIconPath: '/static/tabbar/mine.png',
+				selectedIconPath: '/static/tabbar/mineActive.png',
 				pagePath: 'pages/mine/index',
 				text: '我的',
 			},
