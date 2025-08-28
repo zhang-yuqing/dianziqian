@@ -58,6 +58,12 @@ const jumpIndex = (url) => {
 		url:'../home/index'
 	})
 }
+onLoad((query) => {
+	if(query.type){
+		console.log(query.type)
+		tab.value = Number(query.type)
+	}
+})
 </script>
 
 <style scoped>
