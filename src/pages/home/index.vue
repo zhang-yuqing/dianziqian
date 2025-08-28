@@ -142,6 +142,14 @@ const clickJump = (url) => {
 		url:url
 	})
 }
+
+onMounted(() => {
+	// navigationStyle
+	uni.setNavigationBarColor({
+	    backgroundColor: '#3355FF', 
+	})
+})
+	
 </script>
 
 <style scoped>

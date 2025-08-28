@@ -38,7 +38,7 @@
       {
         "iconPath": "/static/tabbar/Initiate.png",
         "selectedIconPath": "/static/tabbar/Initiate.png",
-        "pagePath": "pages/mine/index"
+        "pagePath": "pages/initiate/index"
       },
       {
         "iconPath": "/static/tabbar/credit.png",
@@ -110,6 +110,14 @@
 	    "navigationBarTitleText": ""
 	  }
 	},
+    {
+      "path": "pages/initiate/index",
+      "type": "page",
+	  "style": {
+		"navigationStyle": "custom",
+	    "navigationBarTitleText": ""
+	  }
+    },
     {
       "path": "pages/home/index",
       "type": "page",

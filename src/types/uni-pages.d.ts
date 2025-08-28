@@ -14,6 +14,7 @@ interface NavigateToOptions {
        "/pages/creditCode/code" |
        "/pages/creditCode/index" |
        "/pages/home/index" |
+       "/pages/initiate/index" |
        "/pages/login/index" |
        "/pages/login/indexCopy" |
        "/pages/mine/index" |
