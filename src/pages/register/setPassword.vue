@@ -65,7 +65,7 @@
 		       </view>
 		     </view>
 		<!-- 确认按钮 -->
-		<btnComponent :btnInfo="{isdisabled:passwordsMatch,btnText:'确认'}" @click="onConfirm"></btnComponent>
+		<btnComponent class="mt-60rpx" :btnInfo="{isdisabled:passwordsMatch,btnText:'确认'}" @click="onConfirm"></btnComponent>
     </view>
   </view>
 </template>

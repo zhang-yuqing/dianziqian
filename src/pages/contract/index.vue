@@ -22,19 +22,6 @@
 	
 	
 	
-	<view class="px-30x">
-		<view class="bottom-con">
-			<view class="left-con">
-				<view class="draft-btn">
-					<image class="images" src="../../static/images/draft.png" mode=""></image>
-				</view>
-				保存草稿
-			</view>
-			<view class="code-btn">
-				<btnComponent :btnInfo="{isdisabled:true,btnText:' 发起签署'}" @click="onConfirm"></btnComponent>
-			</view>
-		</view>
-	</view>
 	
 </view>
 </template>
@@ -118,36 +105,8 @@ const jumpIndex = (url) => {
 .header-con{
 	margin-top: 80rpx;
 }
-.bottom-con{
-	background-color: #fff;
-	display: flex;
-	padding: 0 30rpx;
-}
-.px-30x{
-	width: 100%;
-	paddin: 0 0rpx;
-	position: fixed;
-	bottom: 0;
-}
-.left-con{
-	width: 20%;
-	text-align: center;
-}
-.draft-btn{
-	width: 35rpx;
-	height: 36rpx;
-	text-align: center;
-	margin: auto;
-	margin-top: 60rpx;
-	margin-bottom: 10rpx;
-}
-.images{
-	width: 100%;
-	height: 100%;
-}
-.code-btn{
-	width: 80%;
-}
+
+
 .tabs {
   height: 50rpx;
   font-size: 28rpx !important;

@@ -21,7 +21,7 @@
 		  @complete="onCodeComplete"
 		/>
 		<!-- 确认按钮 -->
-		<btnComponent :btnInfo="{isdisabled:isCodeComplete,btnText:'确认'}" @click="onConfirm"></btnComponent>
+		<btnComponent class="mt-60rpx" :btnInfo="{isdisabled:isCodeComplete,btnText:'确认'}" @click="onConfirm"></btnComponent>
 		
 		<!-- 倒计时提示 -->
 		<view class="countdown" v-if="countdown > 0">

@@ -32,7 +32,7 @@
 			扫一扫上面的二维码图案，查看信用
 		</view>
 		<view class="code-btn">
-			<btnComponent :btnInfo="{isdisabled:true,btnText:'一键分享'}" @click="onConfirm"></btnComponent>
+			<btnComponent class="mt-60rpx" :btnInfo="{isdisabled:true,btnText:'一键分享'}" @click="onConfirm"></btnComponent>
 		</view>
 		 <!-- 操作选项 -->
 		  <view class="operation-btns">

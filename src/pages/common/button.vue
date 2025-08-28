@@ -35,7 +35,7 @@
 
 <style scoped lang="scss">
 .next-btn { 
-  margin-top: 60rpx;
+  // margin-top: 30rpx;
   width: 100%;
   height: 90rpx !important;
   line-height: 90rpx;

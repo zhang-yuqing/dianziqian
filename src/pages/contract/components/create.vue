@@ -132,6 +132,7 @@
 	  </text>
       <!-- <text class="arrow-icon">{{ showMoreSettings ? '↑' : '↓' }}</text> -->
     </view>
+	
     <wd-popup v-model="showPopup" position="bottom" custom-style="height: 70vh;background:#F5F5F5;border-top-right-radius: 18rpx;	border-top-left-radius: 18rpx;">
 		<view class="flex flex-col h-full p-relative">
 			<view class="flex popup-style justify-center items-center h-70px relative">
@@ -205,6 +206,20 @@
     <!-- <button class="submit-btn" @click="submitContract">
       发起签署
     </button> -->
+	
+	<view class="px-30x">
+		<view class="bottom-con">
+			<view class="left-con">
+				<view class="draft-btn">
+					<wd-img class="images" src="../../static/images/draft.png" mode=""></wd-img>
+				</view>
+				保存草稿
+			</view>
+			<view class="code-btn">
+				<btnComponent :btnInfo="{isdisabled:true,btnText:' 发起签署'}" @click="onConfirm"></btnComponent>
+			</view>
+		</view>
+	</view>
   </view>
 </template>
 
@@ -346,7 +361,7 @@ const submitContract = () => {
 .con {
   padding: 16px 0;
   background-color: #f5f5f5;
-  min-height: 90vh;
+  min-height: 74vh;
   margin-bottom: 200rpx;
 }
 
@@ -668,6 +683,36 @@ const submitContract = () => {
 .popup-btn{
 	position: absolute;
 	bottom: 0;
+}
+.px-30x{
+	width: 100%;
+	paddin: 0 0rpx;
+	position: fixed;
+	bottom: 0;
+}
+.left-con{
+	width: 20%;
+	text-align: center;
+}
+.bottom-con{
+	background-color: #fff;
+	display: flex;
+	padding: 20rpx;
+}
+.draft-btn{
+	width: 35rpx;
+	height: 36rpx;
+	text-align: center;
+	margin: auto;
+	/* margin-top: 60rpx; */
+	margin-bottom: 10rpx;
+}
+.images{
+	width: 100%;
+	height: 100%;
+}
+.code-btn{
+	width: 80%;
 }
 /* 适配不同屏幕 */
 /* @media (min-width: 768px) {

@@ -8,6 +8,7 @@ interface NavigateToOptions {
        "/pages/common/button" |
        "/pages/common/VerificationCode" |
        "/pages/contract/index" |
+       "/pages/contract/transaction" |
        "/pages/credit/index" |
        "/pages/credit/progress" |
        "/pages/creditCode/code" |
