@@ -180,7 +180,7 @@ export default defineUniPages({
 	      "path": "pages/mine/index",
 	      "type": "page",
 	      "style": {
-	        "navigationBarTitleText": "我的"
+	        "navigationBarTitleText": ""
 	      }
 	    },
 	    {
