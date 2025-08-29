@@ -41,7 +41,7 @@ export default defineUniPages({
 			{
 				iconPath: '/static/tabbar/Initiate.png',
 				selectedIconPath: '/static/tabbar/Initiate.png',
-				pagePath: 'pages/mine/index',
+				pagePath: 'pages/initiate/index',
 			},
 			{
 				iconPath: '/static/tabbar/credit.png',

@@ -30,7 +30,7 @@ interface NavigateToOptions {
 interface RedirectToOptions extends NavigateToOptions {}
 
 interface SwitchTabOptions {
-  url: "/pages/home/index" | "/pages/contractType/index" | "/pages/mine/index" | "/pages/notify/index" | "/pages/mine/index"
+  url: "/pages/home/index" | "/pages/contractType/index" | "/pages/initiate/index" | "/pages/notify/index" | "/pages/mine/index"
 }
 
 type ReLaunchOptions = NavigateToOptions | SwitchTabOptions;
