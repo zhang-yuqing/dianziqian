@@ -10,6 +10,8 @@ declare module 'vue' {
   export interface GlobalComponents {
     AppRingCharts: typeof import('./components/charts/app-ring-charts.vue')['default']
     GaugeCharts: typeof import('./components/gauge-charts.vue')['default']
+    Header: typeof import('./components/header.vue')['default']
+    HerderTemp: typeof import('./components/search-input-copy.vue')['default']
     MbSelect: typeof import('./components/mb-select.vue')['default']
     MbText: typeof import('./components/mb-text.vue')['default']
     MesTabs: typeof import('./components/mes-tabs.vue')['default']

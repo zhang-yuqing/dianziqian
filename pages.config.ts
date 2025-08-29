@@ -2,14 +2,14 @@ import { defineUniPages } from '@uni-helper/vite-plugin-uni-pages'
 
 export default defineUniPages({
 	globalStyle: {
-		// navigationStyle: 'default',
-		// navigationBarTitleText: '标题',
-		// navigationBarBackgroundColor: '#ffffff',
-		// navigationBarTextStyle: 'black',
-		// backgroundColor: '#f5f5f5',
+		navigationStyle: 'default',
+		navigationBarTitleText: '标题',
+		navigationBarBackgroundColor: '#ffffff',
+		navigationBarTextStyle: 'black',
+		backgroundColor: '#ffffff',
 	},
 	easycom: {
-		autoscan: true,
+		autoscan: false,
 		custom: {
 			'^wd-(.*)': 'wot-design-uni/components/wd-$1/wd-$1.vue',
 			'^(?!z-paging-refresh|z-paging-load-more)z-paging(.*)':
@@ -57,4 +57,159 @@ export default defineUniPages({
 			},
 		],
 	},
+	pages: [
+	    {
+	      "path": "pages/index/index",
+	      "type": "home",
+	      "style": {
+	        "navigationStyle": "custom",
+	        "navigationBarTitleText": "广告"
+	      }
+	    },
+	    {
+	      "path": "pages/common/button",
+	      "type": "page"
+	    },
+	    {
+	      "path": "pages/common/VerificationCode",
+	      "type": "page"
+	    },
+	    {
+	      "path": "pages/credit/index",
+	      "type": "page",
+	      "style": {
+	        "navigationBarTitleText": "",
+			"navigationBarBackgroundColor": "#00062F"
+	      }
+	    },
+	    {
+	      "path": "pages/credit/progress",
+	      "type": "page",
+	      "style": {
+			"navigationStyle": "custom"
+	        // "navigationBarTitleText": "我的历史信用分"
+	      }
+	    },
+		{
+		  "path": "pages/creditCode/index",
+		  "type": "page",
+		  "style": {
+			 "navigationStyle": "custom"
+		  }
+		},
+		{
+		  "path": "pages/contract/index",
+		  "type": "page",
+		  "style": {
+			"navigationStyle": "custom",
+		    "navigationBarTitleText": ""
+		  }
+		},
+		{
+		  "path": "pages/contract/transaction",
+		  "type": "page",
+		  "style": {
+			"navigationStyle": "custom",
+		    "navigationBarTitleText": ""
+		  }
+		},
+		{
+	      "path": "pages/contractType/detail",
+	      "type": "page",
+		  "style": {
+			"navigationStyle": "custom",
+		    "navigationBarTitleText": ""
+		  }
+	    },
+	    {
+	      "path": "pages/contractType/index",
+	      "type": "page",
+		  "style": {
+			"navigationStyle": "custom",
+		    "navigationBarTitleText": ""
+		  }
+	    },
+	    {
+	      "path": "pages/contractType/signature",
+	      "type": "page",
+		  "style": {
+			"navigationStyle": "custom",
+		    "navigationBarTitleText": ""
+		  }
+	    },
+	    {
+	      "path": "pages/contractType/signatureFile",
+	      "type": "page",
+		  "style": {
+			"navigationStyle": "custom",
+		    "navigationBarTitleText": ""
+		  }
+	    },
+	    {
+	      "path": "pages/initiate/index",
+	      "type": "page",
+		  "style": {
+			"navigationStyle": "custom",
+		    "navigationBarTitleText": ""
+		  }
+	    },
+	    {
+	      "path": "pages/home/index",
+	      "type": "page",
+	      "style": {
+	        "navigationBarTitleText": "",
+			"navigationBarBackgroundColor": "#3355FF"
+	      }
+	    },
+	    {
+	      "path": "pages/login/index",
+	      "type": "page",
+	      "style": {
+	        "navigationBarTitleText": ""
+	      }
+	    },
+	    {
+	      "path": "pages/login/indexCopy",
+	      "type": "page",
+	      "style": {
+	        "navigationStyle": "custom",
+	        "navigationBarTitleText": "登录"
+	      }
+	    },
+	    {
+	      "path": "pages/mine/index",
+	      "type": "page",
+	      "style": {
+	        "navigationBarTitleText": "我的"
+	      }
+	    },
+	    {
+	      "path": "pages/notify/index",
+	      "type": "page",
+	      "style": {
+	        "navigationBarTitleText": "通知消息"
+	      }
+	    },
+	    {
+	      "path": "pages/register/index",
+	      "type": "page",
+	      "style": {
+	        "navigationBarTitleText": ""
+	      }
+	    },
+	    {
+	      "path": "pages/register/setPassword",
+	      "type": "page",
+	      "style": {
+	        "navigationBarTitleText": ""
+	      }
+	    },
+	    {
+	      "path": "pages/register/verifyCode",
+	      "type": "page",
+	      "style": {
+	        "navigationBarTitleText": ""
+	      }
+	    }
+    ]
 })

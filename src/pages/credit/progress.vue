@@ -1,19 +1,20 @@
-<route lang="json5" type="page">
+<!-- <route lang="json5" type="page">
 	{
 	layout: 'default',
 	style: {
 	navigationBarTitleText: '我的历史信用分',
 	},
 	}
-</route>
+</route> -->
 <template>
   <view class="container">
-	  <view class="top">
+	  <Header class="bg-white header" :headerInfo="headerObj" @headerEvent="switchPage"></Header>
+	  <!-- <view class="top">
 	  	<view class="back-icon" @click="clickJump('/pages/credit/index')"></view>
 	  	<view class="page-name">
 	  		我的历史信用分
 	  	</view>
-	  </view>
+	  </view> -->
     <!-- 时间轴步骤展示 -->
     <view class="timeline-container">
       <view class="timeline" v-for="(items, index) in timelineData" :key="index">
@@ -48,6 +49,10 @@
 
 <script setup>
 import {ref} from 'vue'
+const headerObj = ref({
+	name: '我的历史信用分',
+	url: "/pages/credit/index",
+});
 const timelineData = ref([
 	{
 	  date: '2025-08',
@@ -126,7 +131,12 @@ const clickJump = (url) => {
 		url:url,//"/pages/credit/progress"
 	})
 }
- 
+
+onMounted(() => {
+	uni.setNavigationBarColor({
+	    backgroundColor: '#ffffff',
+	})
+})
 </script>
 
 <style scoped>
@@ -134,35 +144,10 @@ const clickJump = (url) => {
   background-color: #f5f5f5;
   min-height: 100vh;
   display: flex;
-  padding-top: 50rpx;
-}
-.top{
-	height: 50rpx;
-	display: flex;
-	line-height: 50rpx;
-	text-align: center;
-	position:fixed;
-	width: 100%;
-	background-color: #f5f5f5;
-	z-index: 999;
-	padding-bottom: 20rpx;
-}
-.back-icon{
-	margin-left: 30rpx;
-	position: absolute;
-	width: 30rpx;
-	height: 16rpx;
-	background-size: 100%;
-	margin-top: 5px;
-	background-repeat: no-repeat;
-	background-image: url('../../static/images/icon.png');
-	transform: rotate(90deg); /* 设置旋转角度 */
-}
-.page-name{
-	margin: auto;
-	/* margin-left: 33%; */
-	font-family: PingFang-SC-Bold;
-	font-size: 32rpx;
+  /* padding-top: 50rpx; */
+} 
+.header{
+	padding: 80rpx 0 30rpx 0;
 }
 .page-title {
   font-size: 26rpx;
@@ -189,7 +174,7 @@ const clickJump = (url) => {
   margin: 0 auto;
   width: 100%;
   margin-left: 24%;
-  margin-top: 80rpx;
+  margin-top: 180rpx;
 }
 
 .timeline {

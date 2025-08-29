@@ -141,3 +141,47 @@ body {
 .p-relative{
 	position: relative;
 }
+.p-b-0{
+	padding-bottom: 0 !important;
+}
+
+.common-container {
+	padding-top: 80rpx;
+	display: flex;
+	flex-direction: column;
+	height: calc(100vh - 80rpx);
+	/* min-height: 100vh; */
+	overflow: hidden;
+}
+.bg-white{
+	background-color: #ffffff;
+}
+.header-top{
+	height: 50rpx;
+	display: flex;
+	line-height: 50rpx;
+	text-align: center;
+	position:fixed;
+	width: 100%;
+}
+.header-back-icon{
+	margin-left: 30rpx;
+	position: absolute;
+	width: 30rpx;
+	height: 16rpx;
+	background-size: 100%;
+	margin-top: 5px;
+	background-repeat: no-repeat;
+	background-image: url('../../static/images/icon.png');
+	transform: rotate(90deg); /* 设置旋转角度 */
+}
+.header-page-name{
+	margin: auto;
+	/* margin-left: 33%; */
+	font-family: PingFang-SC-Bold;
+	font-size: 32rpx;
+}
+.fixed-footer{
+	position: fixed;
+	bottom: 0;
+}

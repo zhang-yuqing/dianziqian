@@ -3,12 +3,14 @@
 		layout: 'default',
 		style: {
 			navigationBarTitleText: '', 
+			BackgroundColor: "#fff"
 		},
 	}
 </route>
 <template>
   <view class="register-container"  :style="{ marginTop: safeAreaInsets?.top + 'px' }">
-    <view class="register-title">注册账户</view>
+    
+	<view class="register-title">注册账户</view>
 	<!-- 注册表单区域 -->
     <view class="register-form">
       <!-- 切换选项：手机号/邮箱 -->
@@ -185,6 +187,10 @@ const showAgreement = () => {
 const showPrivacy = () => {
   uni.showToast('隐私协议待实现');
 };
+
+onLoad(() => {
+	
+})
 </script>
 
 <style scoped lang="scss">
