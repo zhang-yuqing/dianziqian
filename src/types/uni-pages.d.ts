@@ -5,7 +5,6 @@
 
 interface NavigateToOptions {
   url: "/pages/index/index" |
-       "/pages/common/button" |
        "/pages/common/VerificationCode" |
        "/pages/contract/index" |
        "/pages/contract/transaction" |
@@ -21,11 +20,15 @@ interface NavigateToOptions {
        "/pages/initiate/index" |
        "/pages/login/index" |
        "/pages/login/indexCopy" |
+       "/pages/mine/authentication" |
        "/pages/mine/index" |
        "/pages/notify/index" |
        "/pages/register/index" |
        "/pages/register/setPassword" |
-       "/pages/register/verifyCode";
+       "/pages/register/verifyCode" |
+       "/pages/setting/deleteAccount" |
+       "/pages/setting/editPhone" |
+       "/pages/setting/index";
 }
 interface RedirectToOptions extends NavigateToOptions {}
 

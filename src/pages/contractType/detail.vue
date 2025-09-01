@@ -155,7 +155,7 @@
 			</view>
 		</view>
 		<view class="w-100% px-15px pt-24px pb-24px box-border popup-bottom-btn">
-			<btnComponent :btnInfo="{isdisabled:true,btnText:'确定'}" @click="onConfirm"></btnComponent>
+			<SubmitBtn :btnInfo="{isdisabled:true,btnText:'确定'}" @click="onConfirm"></SubmitBtn>
 		</view>
 	</view>
 </wd-popup>	
@@ -163,7 +163,6 @@
 
 <script setup>
 import { ref,reactive } from 'vue'
-import btnComponent from '../common/button.vue'
 
 const tab = ref(0);
 const show = ref(false);

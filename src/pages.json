@@ -64,11 +64,6 @@
       }
     },
     {
-      "path": "pages/common/button",
-      "type": "page",
-      "style": {}
-    },
-    {
       "path": "pages/common/VerificationCode",
       "type": "page",
       "style": {}
@@ -182,6 +177,14 @@
       }
     },
     {
+      "path": "pages/mine/authentication",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "个人认证"
+      }
+    },
+    {
       "path": "pages/mine/index",
       "type": "page",
       "style": {
@@ -217,6 +220,30 @@
       "layout": "default",
       "style": {
         "navigationBarTitleText": ""
+      }
+    },
+    {
+      "path": "pages/setting/deleteAccount",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "注销账号"
+      }
+    },
+    {
+      "path": "pages/setting/editPhone",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "修改手机号"
+      }
+    },
+    {
+      "path": "pages/setting/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": " 设置"
       }
     }
   ],

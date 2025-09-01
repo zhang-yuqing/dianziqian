@@ -24,7 +24,7 @@
 		</view>
 		<view class="fixed-bottom-btn">
 			<view class="btn-style">
-				<btnComponent :btnInfo="{isdisabled:true,btnText:'创建合同'}" @click="onConfirm"></btnComponent>
+				<SubmitBtn :btnInfo="{isdisabled:true,btnText:'创建合同'}" @click="onConfirm"></SubmitBtn>
 			</view>
 		</view>
 	</view>
@@ -35,7 +35,6 @@
 	import { onLoad } from '@dcloudio/uni-app';
 	import { ref } from 'vue';
 	import { useToast } from 'wot-design-uni';
-	import btnComponent from '../common/button.vue'
 
 	const toast = useToast()
 	const pdfURL = ref('')

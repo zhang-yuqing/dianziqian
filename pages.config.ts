@@ -58,158 +58,195 @@ export default defineUniPages({
 		],
 	},
 	pages: [
-	    {
-	      "path": "pages/index/index",
-	      "type": "home",
-	      "style": {
-	        "navigationStyle": "custom",
-	        "navigationBarTitleText": "广告"
-	      }
-	    },
-	    {
-	      "path": "pages/common/button",
-	      "type": "page"
-	    },
-	    {
-	      "path": "pages/common/VerificationCode",
-	      "type": "page"
-	    },
-	    {
-	      "path": "pages/credit/index",
-	      "type": "page",
-	      "style": {
-	        "navigationBarTitleText": "",
-			"navigationBarBackgroundColor": "#00062F"
-	      }
-	    },
-	    {
-	      "path": "pages/credit/progress",
-	      "type": "page",
-	      "style": {
-			"navigationStyle": "custom"
-	        // "navigationBarTitleText": "我的历史信用分"
-	      }
-	    },
-		{
-		  "path": "pages/creditCode/index",
-		  "type": "page",
-		  "style": {
-			 "navigationStyle": "custom"
-		  }
-		},
-		{
-		  "path": "pages/contract/index",
-		  "type": "page",
-		  "style": {
-			"navigationStyle": "custom",
-		    "navigationBarTitleText": ""
-		  }
-		},
-		{
-		  "path": "pages/contract/transaction",
-		  "type": "page",
-		  "style": {
-			"navigationStyle": "custom",
-		    "navigationBarTitleText": ""
-		  }
-		},
-		{
-	      "path": "pages/contractType/detail",
-	      "type": "page",
-		  "style": {
-			"navigationStyle": "custom",
-		    "navigationBarTitleText": ""
-		  }
-	    },
-	    {
-	      "path": "pages/contractType/index",
-	      "type": "page",
-		  "style": {
-			"navigationStyle": "custom",
-		    "navigationBarTitleText": ""
-		  }
-	    },
-	    {
-	      "path": "pages/contractType/signature",
-	      "type": "page",
-		  "style": {
-			"navigationStyle": "custom",
-		    "navigationBarTitleText": ""
-		  }
-	    },
-	    {
-	      "path": "pages/contractType/signatureFile",
-	      "type": "page",
-		  "style": {
-			"navigationStyle": "custom",
-		    "navigationBarTitleText": ""
-		  }
-	    },
-	    {
-	      "path": "pages/initiate/index",
-	      "type": "page",
-		  "style": {
-			"navigationStyle": "custom",
-		    "navigationBarTitleText": ""
-		  }
-	    },
-	    {
-	      "path": "pages/home/index",
-	      "type": "page",
-	      "style": {
-	        "navigationBarTitleText": "",
-			"navigationBarBackgroundColor": "#3355FF"
-	      }
-	    },
-	    {
-	      "path": "pages/login/index",
-	      "type": "page",
-	      "style": {
-	        "navigationBarTitleText": ""
-	      }
-	    },
-	    {
-	      "path": "pages/login/indexCopy",
-	      "type": "page",
-	      "style": {
-	        "navigationStyle": "custom",
-	        "navigationBarTitleText": "登录"
-	      }
-	    },
-	    {
-	      "path": "pages/mine/index",
-	      "type": "page",
-	      "style": {
-	        "navigationBarTitleText": ""
-	      }
-	    },
-	    {
-	      "path": "pages/notify/index",
-	      "type": "page",
-	      "style": {
-	        "navigationBarTitleText": "通知消息"
-	      }
-	    },
-	    {
-	      "path": "pages/register/index",
-	      "type": "page",
-	      "style": {
-	        "navigationBarTitleText": ""
-	      }
-	    },
-	    {
-	      "path": "pages/register/setPassword",
-	      "type": "page",
-	      "style": {
-	        "navigationBarTitleText": ""
-	      }
-	    },
-	    {
-	      "path": "pages/register/verifyCode",
-	      "type": "page",
-	      "style": {
-	        "navigationBarTitleText": ""
-	      }
+	  {
+	    "path": "pages/index/index",
+	    "type": "home",
+	    "style": {
+	      "navigationStyle": "custom",
+	      "navigationBarTitleText": "广告"
 	    }
-    ]
+	  },
+	  {
+	    "path": "pages/common/VerificationCode",
+	    "type": "page",
+	    "style": {}
+	  },
+	  {
+	    "path": "pages/contract/index",
+	    "type": "page",
+	    "style": {
+	      "navigationStyle": "custom",
+	      "navigationBarTitleText": ""
+	    }
+	  },
+	  {
+	    "path": "pages/contract/transaction",
+	    "type": "page",
+	    "style": {
+	      "navigationStyle": "custom",
+	      "navigationBarTitleText": ""
+	    }
+	  },
+	  {
+	    "path": "pages/contractType/detail",
+	    "type": "page",
+	    "style": {
+	      "navigationStyle": "custom",
+	      "navigationBarTitleText": ""
+	    }
+	  },
+	  {
+	    "path": "pages/contractType/index",
+	    "type": "page",
+	    "style": {
+	      "navigationStyle": "custom",
+	      "navigationBarTitleText": ""
+	    }
+	  },
+	  {
+	    "path": "pages/contractType/signature",
+	    "type": "page",
+	    "style": {
+	      "navigationStyle": "custom",
+	      "navigationBarTitleText": ""
+	    }
+	  },
+	  {
+	    "path": "pages/contractType/signatureFile",
+	    "type": "page",
+	    "style": {
+	      "navigationStyle": "custom",
+	      "navigationBarTitleText": ""
+	    }
+	  },
+	  {
+	    "path": "pages/credit/index",
+	    "type": "page",
+	    "style": {
+	      "navigationBarTitleText": "",
+	      "navigationBarBackgroundColor": "#00062F"
+	    }
+	  },
+	  {
+	    "path": "pages/credit/progress",
+	    "type": "page",
+	    "style": {
+	      "navigationStyle": "custom"
+	    }
+	  },
+	  {
+	    "path": "pages/creditCode/code",
+	    "type": "page",
+	    "style": {}
+	  },
+	  {
+	    "path": "pages/creditCode/index",
+	    "type": "page",
+	    "style": {
+	      "navigationStyle": "custom"
+	    }
+	  },
+	  {
+	    "path": "pages/home/index",
+	    "type": "page",
+	    "layout": "default",
+	    "style": {
+	      "navigationBarTitleText": "",
+	      "navigationBarBackgroundColor": "#3355FF"
+	    }
+	  },
+	  {
+	    "path": "pages/initiate/index",
+	    "type": "page",
+	    "style": {
+	      "navigationStyle": "custom",
+	      "navigationBarTitleText": ""
+	    }
+	  },
+	  {
+	    "path": "pages/login/index",
+	    "type": "page",
+	    "layout": "default",
+	    "style": {
+	      "navigationBarTitleText": ""
+	    }
+	  },
+	  {
+	    "path": "pages/login/indexCopy",
+	    "type": "page",
+	    "style": {
+	      "navigationStyle": "custom",
+	      "navigationBarTitleText": "登录"
+	    }
+	  },
+	  {
+	    "path": "pages/mine/authentication",
+	    "type": "page",
+	    "style": {
+			  "navigationStyle": "custom",
+			  "navigationBarTitleText": "个人认证"
+		  }
+	  },
+	  {
+	    "path": "pages/mine/index",
+	    "type": "page",
+	    "style": {
+	      "navigationBarTitleText": ""
+	    }
+	  },
+	  {
+	    "path": "pages/notify/index",
+	    "type": "page",
+	    "style": {
+	      "navigationBarTitleText": "通知消息"
+	    }
+	  },
+	  {
+	    "path": "pages/register/index",
+	    "type": "page",
+	    "layout": "default",
+	    "style": {
+	      "navigationBarTitleText": ""
+	    }
+	  },
+	  {
+	    "path": "pages/register/setPassword",
+	    "type": "page",
+	    "layout": "default",
+	    "style": {
+	      "navigationBarTitleText": ""
+	    }
+	  },
+	  {
+	    "path": "pages/register/verifyCode",
+	    "type": "page",
+	    "layout": "default",
+	    "style": {
+	      "navigationBarTitleText": ""
+	    }
+	  },
+	  {
+	    "path": "pages/setting/deleteAccount",
+	    "type": "page",
+	    "style": {
+	  	  "navigationStyle": "custom",
+	  	  "navigationBarTitleText": "注销账号"
+	    }
+	  },
+	  {
+	    "path": "pages/setting/editPhone",
+	    "type": "page",
+	    "style": {
+	  	  "navigationStyle": "custom",
+	  	  "navigationBarTitleText": "修改手机号"}
+	  },
+	  {
+	    "path": "pages/setting/index",
+	    "type": "page",
+	    "style": {
+			  "navigationStyle": "custom",
+			  "navigationBarTitleText": " 设置"
+		  }
+	  }
+	]
 })

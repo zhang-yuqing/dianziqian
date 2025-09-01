@@ -65,7 +65,7 @@
 		       </view>
 		     </view>
 		<!-- 确认按钮 -->
-		<btnComponent class="mt-60rpx" :btnInfo="{isdisabled:passwordsMatch,btnText:'确认'}" @click="onConfirm"></btnComponent>
+		<SubmitBtn class="mt-60rpx" :btnInfo="{isdisabled:passwordsMatch,btnText:'确认'}" @click="onConfirm"></SubmitBtn>
     </view>
   </view>
 </template>
@@ -75,7 +75,6 @@ import { onLoad, onShow } from '@dcloudio/uni-app';
 import { ref, computed, onMounted, watch, watchEffect } from 'vue';
 import { useRouter } from 'vue-router';
 
-import btnComponent from '../common/button.vue'
 
 // 获取屏幕边界到安全区域距离
 const { safeAreaInsets } = uni.getSystemInfoSync();

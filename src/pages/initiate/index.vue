@@ -33,7 +33,6 @@
 	import { ref } from 'vue';
 	import { useToast } from 'wot-design-uni';
 	
-	import btnComponent from '../common/button.vue'
 
 	const toast = useToast()
 	const pdfURL = ref('')

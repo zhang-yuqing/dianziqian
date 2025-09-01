@@ -197,7 +197,7 @@
 			  </view>
 			</view>
 			<view class="w-100% px-15px pt-24px pb-24px box-border popup-btn">
-				<btnComponent :btnInfo="{isdisabled:true,btnText:'确定'}" @click="onConfirm"></btnComponent>
+				<SubmitBtn :btnInfo="{isdisabled:true,btnText:'确定'}" @click="onConfirm"></SubmitBtn>
 			</view>
 		</view>
 	</wd-popup>
@@ -216,7 +216,7 @@
 				保存草稿
 			</view>
 			<view class="code-btn">
-				<btnComponent :btnInfo="{isdisabled:true,btnText:' 发起签署'}" @click="onConfirm"></btnComponent>
+				<SubmitBtn :btnInfo="{isdisabled:true,btnText:' 发起签署'}" @click="onConfirm"></SubmitBtn>
 			</view>
 		</view>
 	</view>
@@ -225,7 +225,6 @@
 
 <script setup>
 import { ref } from 'vue';
-import btnComponent from '../../common/button.vue'
 // import { showToast, chooseImage, navigateTo } from '@dcloudio/uni-app';
 const showPopup = ref(false);
 // 合同文件相关

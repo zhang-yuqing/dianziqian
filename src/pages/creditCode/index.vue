@@ -32,7 +32,7 @@
 			扫一扫上面的二维码图案，查看信用
 		</view>
 		<view class="code-btn">
-			<btnComponent class="mt-60rpx" :btnInfo="{isdisabled:true,btnText:'一键分享'}" @click="onConfirm"></btnComponent>
+			<SubmitBtn class="mt-60rpx" :btnInfo="{isdisabled:true,btnText:'一键分享'}" @click="onConfirm"></SubmitBtn>
 		</view>
 		 <!-- 操作选项 -->
 		  <view class="operation-btns">
@@ -46,7 +46,6 @@
 
 <script setup>
 import { ref } from 'vue'
-import btnComponent from '../common/button.vue'
 
 import UQRCode from 'uqrcodejs'; 
 import { showToast, showLoading, hideLoading, saveImageToPhotosAlbum, share } from '@/utils/uni-api';

@@ -24,7 +24,6 @@
 
 <script setup>
 import { ref,reactive } from 'vue'
-import btnComponent from '../common/button.vue'
 import createComponent from './components/create.vue'
 import templateComponent from './components/template.vue'
 import draftComponent from './components/draft.vue'

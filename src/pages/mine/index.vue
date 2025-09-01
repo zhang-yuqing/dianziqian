@@ -30,7 +30,7 @@
 
 		<main class="flex-grow-1 relative">
 			<view class="pl-30rpx">
-				<view class="alone-list-con" v-for="(item,i) in aloneList" :key="i">
+				<view class="alone-list-con" v-for="(item,i) in aloneList" :key="i" @click="jumpPage(item.page)">
 					<view class="alone-list-con-img">
 						<wd-img :src="item.icon" mode="图片" class="list-left-img"></wd-img> 
 					</view>
@@ -42,7 +42,7 @@
 					</view>
 				</view>
 				<view class="bg-#ffffff list-con-radius">
-					<view class="list-con" v-for="(item,i) in groupList" :key="i">
+					<view class="list-con" v-for="(item,i) in groupList" :key="i" @click="jumpPage(item.page)">
 						<view class="alone-list-con-img">
 							<wd-img :src="item.icon" mode="图片" class="list-left-img"></wd-img> 
 						</view>
@@ -78,15 +78,21 @@
 	const { safeAreaInsets } = uni.getSystemInfoSync()
 	
 	const aloneList = ref([
-		{name: '个人认证', icon: '../../static/mineImg/card.png', type: 'personal'},
-		{name: '我的收藏', icon: '../../static/mineImg/collect.png', type: 'collect'}
+		{name: '个人认证', icon: '../../static/mineImg/card.png', page: '/pages/mine/authentication'},
+		{name: '我的收藏', icon: '../../static/mineImg/collect.png', page: '/pages/mine/authentication'}
 	])
 	const groupList = ref([
-		{name: '通知设置', icon: '../../static/mineImg/notice.png', type: 'notice'},
-		{name: '消息中心', icon: '../../static/mineImg/info.png', type: 'info'},
-		{name: '客服支持', icon: '../../static/mineImg/service.png', type: 'service'},
-		{name: '设置', icon: '../../static/mineImg/setting.png', type: 'setting'},
+		{name: '通知设置', icon: '../../static/mineImg/notice.png', page: '/pages/mine/authentication'},
+		{name: '消息中心', icon: '../../static/mineImg/info.png', page: '/pages/mine/authentication'},
+		{name: '客服支持', icon: '../../static/mineImg/service.png', page: '/pages/mine/authentication'},
+		{name: '设置', icon: '../../static/mineImg/setting.png', page: '/pages/setting/index'},
 	])
+	
+	const jumpPage = (page) => {
+		uni.navigateTo({
+			url:page
+		})
+	}
 
 	function handleLogout() {
 		message

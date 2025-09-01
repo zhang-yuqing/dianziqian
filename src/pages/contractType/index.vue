@@ -44,7 +44,6 @@
 
 <script setup>
 import { ref,reactive } from 'vue'
-import btnComponent from '../common/button.vue'
 
 const tab = ref(0);
 
