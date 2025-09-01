@@ -27,6 +27,7 @@ interface NavigateToOptions {
        "/pages/register/setPassword" |
        "/pages/register/verifyCode" |
        "/pages/setting/deleteAccount" |
+       "/pages/setting/editPassword" |
        "/pages/setting/editPhone" |
        "/pages/setting/index";
 }

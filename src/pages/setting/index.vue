@@ -66,7 +66,7 @@
 		{name: '头像', page: '/pages/mine/authentication',type:'url'},
 		{name: '多语言',  page: '/pages/mine/authentication',type:'popup'},
 		{name: '修改手机号',  page: '/pages/setting/editPhone',type:'url'},
-		{name: '修改密码',  page: '/pages/setting/index',type:'url'},
+		{name: '修改密码',  page: '/pages/setting/editPassword',type:'url'},
 	])
 	const account = ref([
 		{name: '注销账号',  page: '/pages/setting/deleteAccount',type:'url'},

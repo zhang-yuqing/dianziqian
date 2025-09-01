@@ -234,6 +234,12 @@ export default defineUniPages({
 	    }
 	  },
 	  {
+	    "path": "pages/setting/editPassword",
+	    "type": "page",
+	    "style": {"navigationStyle": "custom",
+	  	  "navigationBarTitleText": "修改密码"}
+	  },
+	  {
 	    "path": "pages/setting/editPhone",
 	    "type": "page",
 	    "style": {
