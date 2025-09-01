@@ -91,7 +91,7 @@
 
       <!-- 其他操作 -->
       <view class="flex mt-20rpx">
-      	<view class="code w-50">验证码登录</view>
+      	<view class="code w-50" @click="jumpPage('/pages/login/codeLogin')">验证码登录</view>
       	<view class="text-right w-50 register">注册账户</view>
       </view>
     </view>
@@ -164,9 +164,9 @@ const canProceed = computed(() => {
 });
 
 // 导航返回
-const navigateBack = () => {
+const jumpPage = (url) => {
   uni.navigateTo({
-  	url: '/pages/index/index'
+  	url:url,// '/pages/login/codeLogin'
   })
 };
 

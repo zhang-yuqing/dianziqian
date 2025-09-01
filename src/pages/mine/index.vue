@@ -82,15 +82,15 @@
 		{name: '我的收藏', icon: '../../static/mineImg/collect.png', page: '/pages/mine/authentication'}
 	])
 	const groupList = ref([
-		{name: '通知设置', icon: '../../static/mineImg/notice.png', page: '/pages/mine/authentication'},
-		{name: '消息中心', icon: '../../static/mineImg/info.png', page: '/pages/mine/authentication'},
+		{name: '通知设置', icon: '../../static/mineImg/notice.png', page: '/pages/inform/index'},
+		{name: '消息中心', icon: '../../static/mineImg/info.png', page: '/pages/notify/index'},
 		{name: '客服支持', icon: '../../static/mineImg/service.png', page: '/pages/mine/authentication'},
 		{name: '设置', icon: '../../static/mineImg/setting.png', page: '/pages/setting/index'},
 	])
 	
-	const jumpPage = (page) => {
+	const jumpPage = (url) => {
 		uni.navigateTo({
-			url:page
+			url:url
 		})
 	}
 

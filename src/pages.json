@@ -43,7 +43,7 @@
       {
         "iconPath": "/static/tabbar/credit.png",
         "selectedIconPath": "/static/tabbar/credit.png",
-        "pagePath": "pages/notify/index",
+        "pagePath": "pages/credit/index",
         "text": "信用"
       },
       {
@@ -153,10 +153,26 @@
       }
     },
     {
+      "path": "pages/inform/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": ""
+      }
+    },
+    {
       "path": "pages/initiate/index",
       "type": "page",
       "style": {
         "navigationStyle": "custom",
+        "navigationBarTitleText": ""
+      }
+    },
+    {
+      "path": "pages/login/codeLogin",
+      "type": "page",
+      "layout": "default",
+      "style": {
         "navigationBarTitleText": ""
       }
     },
@@ -193,6 +209,14 @@
     },
     {
       "path": "pages/notify/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "通知消息"
+      }
+    },
+    {
+      "path": "pages/notify/indexCopy",
       "type": "page",
       "style": {
         "navigationBarTitleText": "通知消息"

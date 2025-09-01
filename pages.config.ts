@@ -46,7 +46,7 @@ export default defineUniPages({
 			{
 				iconPath: '/static/tabbar/credit.png',
 				selectedIconPath: '/static/tabbar/credit.png',
-				pagePath: 'pages/notify/index',
+				pagePath: 'pages/credit/index',
 				text: '信用',
 			},
 			{
@@ -156,12 +156,28 @@ export default defineUniPages({
 	    }
 	  },
 	  {
+	    "path": "pages/inform/index",
+	    "type": "page",
+	    "style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": ""
+		}
+	  },
+	  {
 	    "path": "pages/initiate/index",
 	    "type": "page",
 	    "style": {
 	      "navigationStyle": "custom",
 	      "navigationBarTitleText": ""
 	    }
+	  },
+	  {
+	    "path": "pages/login/codeLogin",
+	    "type": "page",
+	    "style": {
+			// "navigationStyle": "custom",
+			"navigationBarTitleText": ""
+		}
 	  },
 	  {
 	    "path": "pages/login/index",
@@ -198,7 +214,8 @@ export default defineUniPages({
 	    "path": "pages/notify/index",
 	    "type": "page",
 	    "style": {
-	      "navigationBarTitleText": "通知消息"
+			"navigationStyle": "custom",
+	        "navigationBarTitleText": "通知消息"
 	    }
 	  },
 	  {

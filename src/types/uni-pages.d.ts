@@ -17,12 +17,15 @@ interface NavigateToOptions {
        "/pages/creditCode/code" |
        "/pages/creditCode/index" |
        "/pages/home/index" |
+       "/pages/inform/index" |
        "/pages/initiate/index" |
+       "/pages/login/codeLogin" |
        "/pages/login/index" |
        "/pages/login/indexCopy" |
        "/pages/mine/authentication" |
        "/pages/mine/index" |
        "/pages/notify/index" |
+       "/pages/notify/indexCopy" |
        "/pages/register/index" |
        "/pages/register/setPassword" |
        "/pages/register/verifyCode" |
@@ -34,7 +37,7 @@ interface NavigateToOptions {
 interface RedirectToOptions extends NavigateToOptions {}
 
 interface SwitchTabOptions {
-  url: "/pages/home/index" | "/pages/contractType/index" | "/pages/initiate/index" | "/pages/notify/index" | "/pages/mine/index"
+  url: "/pages/home/index" | "/pages/contractType/index" | "/pages/initiate/index" | "/pages/credit/index" | "/pages/mine/index"
 }
 
 type ReLaunchOptions = NavigateToOptions | SwitchTabOptions;
