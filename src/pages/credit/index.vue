@@ -6,8 +6,8 @@
 		<view class="header-title">
 			提升信用
 		</view>
-		<view @click="jumpIndex('../home/index')">
-			<img class="back-icon"src="../../static/images/backBtn.png" alt="" />
+		<view class="back-icon" @click="jumpIndex('../home/index')">
+			<
 		</view>
       <view class="radar-chart">
 		<view class="">
@@ -171,17 +171,19 @@ onLoad(() => {
 .back-icon{
 	width: 16rpx;
 	height: 30rpx;
+	color: #ffffff;
+	transform: scaleY(2);
 }
 .history{
 	position: absolute;
 	right: 0;
 	top: 40px;
-	width: 178rpx;
-	height: 60rpx;
+	/* width: 178rpx;
+	height: 60rpx; */
+	padding: 10rpx 15rpx;
 	background: rgba(255, 255, 255, 0.1);
 	border-radius: 30rpx 0rpx 0rpx 30rpx;
 	text-align: center;
-	line-height: 60rpx;;
 	font-size: 24rpx;
 	font-family: PingFang-SC-Regular;
 }

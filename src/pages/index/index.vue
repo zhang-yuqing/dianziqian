@@ -53,7 +53,7 @@ const skipAd = () => {
 // 跳转到首页
 const goToHomePage = () => {
   // 这里可以根据实际需求修改跳转的路由
-  uni.navigateTo({ url: '/pages/register/index' })
+  uni.navigateTo({ url: '/pages/login/index' })
 };
 
 // 进度更新

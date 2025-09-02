@@ -5,7 +5,7 @@
       <template v-for="(step, index) in steps" :key="index">
         <!-- 步骤节点 -->
         <view class="step-item" :class="{ active: currentStep > index, completed: currentStep > index + 1 }">
-          <view class="step-number" :style="index == 2 ? 'margin-top:3rpx;' : 'margin-top:10rpx'">
+          <view class="step-number" :style="index == 2 ? 'margin-top:3rpx;' : 'margin-top:5rpx'">
             <!--  v-else <text v-if="currentStep > index + 1" class="icon-check">{{index + 1}}</text> -->
             <text>{{ index + 1 }}</text>
           </view>
@@ -137,8 +137,10 @@ const emitEvent = (val) => {
   font-size: 32rpx;
 }
 .step-icon{
+	width: 24rpx;
+	text-align: center;
 	font-size: 32rpx;
 	display: inline-block;
-	margin:0 12rpx;
+	line-height: 30rpx;
 }
 </style>

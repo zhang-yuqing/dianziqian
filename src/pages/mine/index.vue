@@ -28,7 +28,7 @@
 			</view> 
 		</header>
 
-		<main class="flex-grow-1 relative">
+		<main class="flex-grow-1 relative info-main">
 			<view class="pl-30rpx">
 				<view class="alone-list-con" v-for="(item,i) in aloneList" :key="i" @click="jumpPage(item.page)">
 					<view class="alone-list-con-img">
@@ -115,6 +115,9 @@
 .mine-container{
 	min-height: calc(100vh - 180rpx);
 }
+.info-main{
+	height: calc(100vh - 180rpx);
+}
 .user-name{
 	font-family: PingFang-SC-Bold;
 	font-size: 46rpx;
@@ -126,12 +129,13 @@
 	color: #666666;
 }
 .authentication-badge{
-	width: 132rpx;
-	height: 48rpx;
+	// width: 132rpx;
+	// height: 48rpx;
+	padding: 9rpx 20rpx;
 	background: #3355FF;
 	border-radius: 24rpx;
 	text-align: center;
-	line-height: 48rpx;
+	// line-height: 48rpx;
 	margin-left: auto;
 	font-family: PingFang-SC-Regular;
 	font-size: 24rpx;

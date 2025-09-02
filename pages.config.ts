@@ -19,7 +19,7 @@ export default defineUniPages({
 	tabBar: {
 		color: '#999999',
 		selectedColor: '#688bdc',
-		backgroundColor: '#F8F8F8',
+		backgroundColor: '#FFFFFF',
 		borderStyle: 'black',
 		height: '50px',
 		fontSize: '10px',
@@ -160,6 +160,14 @@ export default defineUniPages({
 	    "style": {
 	      "navigationStyle": "custom"
 	    }
+	  },
+	  {
+	    "path": "pages/demand/index",
+	    "type": "page",
+	    "style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": "发起需求"
+		}
 	  },
 	  {
 	    "path": "pages/home/index",

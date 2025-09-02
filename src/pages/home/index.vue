@@ -77,7 +77,7 @@
     <view class="market-section">
       <text class="section-title">市场动态</text>
       <view class="news-cards">
-        <view class="news-card" v-for="(item, index) in marketNews" :key="index" :style="{ backgroundColor: item.bgColor,color:item.color }">
+        <view class="news-card" @click="clickJump('/pages/market/index')" v-for="(item, index) in marketNews" :key="index" :style="{ backgroundColor: item.bgColor,color:item.color }">
           <view class="news-header">
             <text class="news-type">{{ item.type }}</text>
 			<wd-img :src="item.iconsrc" mode="图片" style="width:22rpx;height:28rpx;"></wd-img> 
@@ -108,7 +108,7 @@ const markers = ref([150, 300, 450, 600, 750, 900]);
 // 功能菜单数据
 const topFunctions = ref([
   { name: '信用码', icon: 'creditcard', bgColor: '#52c41a',iconsrc:'../../static/images/code.png',url:'/pages/creditCode/index' },
-  { name: '发需求', icon: 'compose', bgColor: '#1890ff',iconsrc:'../../static/images/demand.png',url:'/pages/creditCode/index' },
+  { name: '发需求', icon: 'compose', bgColor: '#1890ff',iconsrc:'../../static/images/demand.png',url:'/pages/demand/index' },
   { name: '建合同', icon: 'file-text', bgColor: '#fa8c16',iconsrc:'../../static/images/contract.png',url:'/pages/contract/index' },
   { name: '扫一扫', icon: 'scan', bgColor: '#722ed1',iconsrc:'../../static/images/scanCode.png',url:'/pages/creditCode/index' }
 ]);
@@ -215,12 +215,13 @@ onMounted(() => {
   position: absolute;
   top: 10rpx;
   right: 0rpx;
-  width: 148rpx;
-  border-radius: 28rpx;
-  border: 2px solid #FFFFFF;
-  height: 56rpx;
+  /* width: 148rpx; */
+  border-radius: 50rpx;
+  border: 1px solid #FFFFFF;
+  /* height: 56rpx; */
+  padding: 9rpx 16rpx;
   text-align: center;
-  line-height: 56rpx;
+  /* line-height: 56rpx; */
   font-family: PingFang-SC-Regular;
  /* background-color: rgba(255, 255, 255, 0.2);
   color: #ffffff;

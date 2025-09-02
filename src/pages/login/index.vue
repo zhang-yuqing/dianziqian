@@ -92,7 +92,7 @@
       <!-- 其他操作 -->
       <view class="flex mt-20rpx">
       	<view class="code w-50" @click="jumpPage('/pages/login/codeLogin')">验证码登录</view>
-      	<view class="text-right w-50 register">注册账户</view>
+      	<view class="text-right w-50 register" @click="jumpPage('/pages/register/index')">注册账户</view>
       </view>
     </view>
 
