@@ -199,18 +199,18 @@ const saveSignature = () => {
 const getPositionInCanvas = (e) => {
   // 获取画布位置信息
   const query = uni.createSelectorQuery().in(this);
-  let rect = null;
+  let coordinates = "";
   
   // 使用同步方式获取位置信息
-  query.select('.signature-canvas')
-    .boundingClientRect(data => {
-      rect = data;
-    })
-    .exec();
+  query.select('.signature-canvas').boundingClientRect(data => {
+      coordinates = data;
+	  console.log(data.left,data.top)
+   }).exec();
   
   // 计算相对坐标
-  const x = e.touches[0].clientX - rect.left;
-  const y = e.touches[0].clientY - rect.top;
+  console.log(coordinates)
+  const x = e.touches[0].clientX - coordinates.left;
+  const y = e.touches[0].clientY - coordinates.top;
   
   return { x, y };
 };

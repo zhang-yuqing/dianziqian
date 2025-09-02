@@ -162,6 +162,22 @@ export default defineUniPages({
 	    }
 	  },
 	  {
+	    "path": "pages/demand/homeDetail",
+	    "type": "page",
+	    "style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": "供需详情"
+		}
+	  },
+	  {
+	    "path": "pages/demand/collectDetail",
+	    "type": "page",
+	    "style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": "供需收藏详情"
+		}
+	  },
+	  {
 	    "path": "pages/demand/index",
 	    "type": "page",
 	    "style": {

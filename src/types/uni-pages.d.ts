@@ -18,6 +18,9 @@ interface NavigateToOptions {
        "/pages/credit/tabIndex" |
        "/pages/creditCode/code" |
        "/pages/creditCode/index" |
+       "/pages/demand/baidu" |
+       "/pages/demand/collectDetail" |
+       "/pages/demand/homeDetail" |
        "/pages/demand/index" |
        "/pages/home/index" |
        "/pages/inform/index" |
