@@ -67,6 +67,14 @@ export default defineUniPages({
 	    }
 	  },
 	  {
+	    "path": "pages/collect/index",
+	    "type": "page",
+	    "style": {
+	  	  "navigationStyle": "custom",
+	  	  "navigationBarTitleText": "收藏"
+	    }
+	  },
+	  {
 	    "path": "pages/common/VerificationCode",
 	    "type": "page",
 	    "style": {}
@@ -241,6 +249,14 @@ export default defineUniPages({
 	      "navigationBarTitleText": ""
 	    }
 	  },
+     {
+       "path": "pages/service/index",
+       "type": "page",
+       "style": {
+		   "navigationStyle": "custom",
+		   "navigationBarTitleText": "客服"
+	   }
+     },
 	  {
 	    "path": "pages/register/verifyCode",
 	    "type": "page",

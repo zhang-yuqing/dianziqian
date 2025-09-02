@@ -58,7 +58,7 @@
 	import { useDebounceFn } from '@vueuse/core'
 	import { computed, ref } from 'vue'
 	import { onShow } from '@dcloudio/uni-app'
-	import { fetchNotificationReadByAnntId } from '@/service/index'
+	// import { fetchNotificationReadByAnntId } from '@/service/index'
 	import MbText from '@/components/mb-text.vue'
 	import { useMessage } from 'wot-design-uni'
 	import { getUnreadMessageCount } from '@/utils/notify'
@@ -151,13 +151,13 @@
 	}
 
 	async function onRead(anntId : string) {
-		message.confirm({
-			title: '确认已读？'
-		}).then(async () => {
-			await fetchNotificationReadByAnntId(anntId)
-			await getUnreadMessageCount()
-			paging.value?.reload()
-		})
+		// message.confirm({
+		// 	title: '确认已读？'
+		// }).then(async () => {
+		// 	await fetchNotificationReadByAnntId(anntId)
+		// 	await getUnreadMessageCount()
+		// 	paging.value?.reload()
+		// })
 	}
 
 	onShow(() => {

@@ -118,3 +118,11 @@
 		}
 	}
 </style>
+
+<style>
+	.wd-checkbox__shape{
+		width: 32rpx !important;
+		height: 32rpx !important;
+		font-size: 32rpx !important;
+	}
+</style>

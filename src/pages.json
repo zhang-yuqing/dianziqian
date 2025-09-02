@@ -64,6 +64,14 @@
       }
     },
     {
+      "path": "pages/collect/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "收藏"
+      }
+    },
+    {
       "path": "pages/common/VerificationCode",
       "type": "page",
       "style": {}
@@ -251,6 +259,14 @@
       "layout": "default",
       "style": {
         "navigationBarTitleText": ""
+      }
+    },
+    {
+      "path": "pages/service/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "客服"
       }
     },
     {

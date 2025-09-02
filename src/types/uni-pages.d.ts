@@ -5,6 +5,7 @@
 
 interface NavigateToOptions {
   url: "/pages/index/index" |
+       "/pages/collect/index" |
        "/pages/common/VerificationCode" |
        "/pages/contract/index" |
        "/pages/contract/transaction" |
@@ -30,6 +31,7 @@ interface NavigateToOptions {
        "/pages/register/index" |
        "/pages/register/setPassword" |
        "/pages/register/verifyCode" |
+       "/pages/service/index" |
        "/pages/setting/deleteAccount" |
        "/pages/setting/editPassword" |
        "/pages/setting/editPhone" |

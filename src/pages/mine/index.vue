@@ -79,12 +79,12 @@
 	
 	const aloneList = ref([
 		{name: '个人认证', icon: '../../static/mineImg/card.png', page: '/pages/mine/authentication'},
-		{name: '我的收藏', icon: '../../static/mineImg/collect.png', page: '/pages/mine/authentication'}
+		{name: '我的收藏', icon: '../../static/mineImg/collect.png', page: '/pages/collect/index'}
 	])
 	const groupList = ref([
 		{name: '通知设置', icon: '../../static/mineImg/notice.png', page: '/pages/inform/index'},
 		{name: '消息中心', icon: '../../static/mineImg/info.png', page: '/pages/notify/index'},
-		{name: '客服支持', icon: '../../static/mineImg/service.png', page: '/pages/mine/authentication'},
+		{name: '客服支持', icon: '../../static/mineImg/service.png', page: '/pages/service/index'},
 		{name: '设置', icon: '../../static/mineImg/setting.png', page: '/pages/setting/index'},
 	])
 	
