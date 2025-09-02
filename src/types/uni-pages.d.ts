@@ -14,6 +14,7 @@ interface NavigateToOptions {
        "/pages/contractType/signatureFile" |
        "/pages/credit/index" |
        "/pages/credit/progress" |
+       "/pages/credit/tabIndex" |
        "/pages/creditCode/code" |
        "/pages/creditCode/index" |
        "/pages/home/index" |
@@ -37,7 +38,7 @@ interface NavigateToOptions {
 interface RedirectToOptions extends NavigateToOptions {}
 
 interface SwitchTabOptions {
-  url: "/pages/home/index" | "/pages/contractType/index" | "/pages/initiate/index" | "/pages/credit/index" | "/pages/mine/index"
+  url: "/pages/home/index" | "/pages/contractType/index" | "/pages/initiate/index" | "/pages/credit/tabIndex" | "/pages/mine/index"
 }
 
 type ReLaunchOptions = NavigateToOptions | SwitchTabOptions;

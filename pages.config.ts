@@ -28,7 +28,7 @@ export default defineUniPages({
 		list: [
 			{
 				iconPath: '/static/tabbar/home.png',
-				selectedIconPath: '/static/tabbar/home.png',
+				selectedIconPath: '/static/tabbar/homeActive.png',
 				pagePath: 'pages/home/index',
 				text: '首页',
 			},
@@ -46,7 +46,7 @@ export default defineUniPages({
 			{
 				iconPath: '/static/tabbar/credit.png',
 				selectedIconPath: '/static/tabbar/credit.png',
-				pagePath: 'pages/credit/index',
+				pagePath: 'pages/credit/tabIndex',
 				text: '信用',
 			},
 			{
@@ -132,6 +132,13 @@ export default defineUniPages({
 	    "type": "page",
 	    "style": {
 	      "navigationStyle": "custom"
+	    }
+	  },
+	  {
+	    "path": "pages/credit/tabIndex",
+	    "type": "page",
+	    "style": {
+	  	  "navigationStyle": "custom"
 	    }
 	  },
 	  {
