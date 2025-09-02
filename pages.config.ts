@@ -211,6 +211,14 @@ export default defineUniPages({
 	    }
 	  },
 	  {
+	    "path": "pages/market/index",
+	    "type": "page",
+	    "style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": "市场动态"
+		}
+	  },
+	  {
 	    "path": "pages/mine/authentication",
 	    "type": "page",
 	    "style": {

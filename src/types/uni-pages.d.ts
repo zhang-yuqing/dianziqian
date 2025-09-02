@@ -24,6 +24,7 @@ interface NavigateToOptions {
        "/pages/login/codeLogin" |
        "/pages/login/index" |
        "/pages/login/indexCopy" |
+       "/pages/market/index" |
        "/pages/mine/authentication" |
        "/pages/mine/index" |
        "/pages/notify/index" |
